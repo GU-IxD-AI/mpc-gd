@@ -1,0 +1,221 @@
+{
+  "format": "mpcgd-controller-shape-pack",
+  "formatVersion": 2,
+  "source": "Engine/GridGenerator.swift",
+  "normativeSource": {
+    "note": "This file is a catalog. The normative generator is controller-shape-pseudocode.md, verified against the compiled Swift source.",
+    "generatorSpec": "controller-shape-pseudocode.md",
+    "sections": "4 (packaging pipeline) and 8 (family generators)",
+    "referenceImplementation": "reference/controller_geometry.py",
+    "goldenData": "reference/controller-golden.json",
+    "verification": "reference/build_reference.py lifts getLines/getPolys/getBoundingBox from Engine/GridGenerator.swift, compiles them with swiftc, and compares against the Python reference for 729 shape/orientation/grain combinations at two sizes and both device classes, plus the 25 shipped tuples. If this catalog disagrees with the pseudocode or reference, the pseudocode/reference wins."
+  },
+  "geometryModel": "procedural-normalized-2d",
+  "parameters": {
+    "controllerPack": {
+      "grid": 1,
+      "characterImage": 2,
+      "none": 0
+    },
+    "shape": {
+      "min": 0,
+      "max": 8,
+      "meaning": "family index"
+    },
+    "orientation": {
+      "min": 0,
+      "max": 8,
+      "meaning": "family-specific construction variant; not a generic rotation"
+    },
+    "grain": {
+      "min": 0,
+      "max": 8,
+      "meaning": "family/orientation-specific complexity or spacing"
+    },
+    "size": {
+      "min": 1,
+      "max": 62,
+      "meaning": "controller scale in sixty-seconds of the normalized viewport"
+    },
+    "reflectionID": {
+      "min": 0,
+      "max": 3,
+      "meaning": "post-generation orientation/reflection"
+    }
+  },
+  "coordinateSystem": {
+    "baseBounds": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "origin": "bottom-left in SpriteKit scene coordinates",
+    "normalization": "family generators produce unit-square coordinates; some call stretchLines/stretchPolys to fit the selected screen aspect ratio",
+    "sizeTransform": "scale=size/62; margin=(1-scale)/2; x'=margin+x*scale; y'=margin+y*scale",
+    "sceneTransform": "xScene=x'*sceneWidth; yScene=y'*sceneHeight",
+    "deviceAspectVariants": {
+      "iPhone": "y'=y*(9/16)+(1-9/16)/2",
+      "iPad": "y'=y*(3/4)+(1-3/4)/2"
+    },
+    "additionalDrawingAdjustment": "getGridDrawing adds 2 scene points to line x coordinates; iPhone-simulated-as-iPad scales drawing y by 3/4"
+  },
+  "families": [
+    {
+      "index": 0,
+      "name": "Rectangle",
+      "lineGenerator": "getSquareLines",
+      "convexPolygonGenerator": "getSquarePolys",
+      "orientationRange": [
+        0,
+        8
+      ],
+      "grainRange": [
+        0,
+        8
+      ],
+      "constructionSummary": "Outer rectangular boundary; orientations remove or split selected sides, create inset rectangles, or corner containers. Grain controls inset/segment spacing."
+    },
+    {
+      "index": 1,
+      "name": "Circular",
+      "lineGenerator": "getCircularLines",
+      "convexPolygonGenerator": "getCircularPolys",
+      "orientationRange": [
+        0,
+        8
+      ],
+      "grainRange": [
+        0,
+        8
+      ],
+      "constructionSummary": "Regular polygon/circle approximation. Orientation selects outline, alternating spokes, wedges, hub/ring structures, or triangular sectors; grain controls segment count."
+    },
+    {
+      "index": 2,
+      "name": "Bins",
+      "lineGenerator": "getBinLines",
+      "convexPolygonGenerator": "getBinPolys",
+      "orientationRange": [
+        0,
+        8
+      ],
+      "grainRange": [
+        0,
+        8
+      ],
+      "constructionSummary": "Parallel partitions in a square bin area. Orientation chooses axis and boundary/midline combinations; grain controls partition count. No filled physics polygons."
+    },
+    {
+      "index": 3,
+      "name": "Pachinko",
+      "lineGenerator": "getPachinkoLines",
+      "convexPolygonGenerator": "getPachinkoPolys",
+      "orientationRange": [
+        0,
+        8
+      ],
+      "grainRange": [
+        0,
+        8
+      ],
+      "constructionSummary": "Staggered cell lattice. Orientation selects cell edges, diamonds, crosses, diagonals, octagons, or chevrons; grain controls cell density."
+    },
+    {
+      "index": 4,
+      "name": "Blocks",
+      "lineGenerator": "getStepLines",
+      "convexPolygonGenerator": "getStepPolys",
+      "orientationRange": [
+        0,
+        8
+      ],
+      "grainRange": [
+        0,
+        8
+      ],
+      "constructionSummary": "Repeated stepped blocks with a height profile. Orientation selects horizontal/vertical placement and filled variants; grain controls number and height of steps."
+    },
+    {
+      "index": 5,
+      "name": "ZigZag",
+      "lineGenerator": "getZigZagLines",
+      "convexPolygonGenerator": "getZigZagPolys",
+      "orientationRange": [
+        0,
+        8
+      ],
+      "grainRange": [
+        0,
+        8
+      ],
+      "constructionSummary": "Repeated in/out zigzag or maze-like bands. Orientation selects axis, phase, and band arrangement; grain controls zig count. No filled physics polygons."
+    },
+    {
+      "index": 6,
+      "name": "Maze",
+      "lineGenerator": "getMazeLines",
+      "convexPolygonGenerator": "getMazePolys",
+      "orientationRange": [
+        0,
+        8
+      ],
+      "grainRange": [
+        0,
+        8
+      ],
+      "constructionSummary": "Orientation-specific maze constructions: repeated zig paths, winding path, hole grids, octagon fields, diagonal partitions, or triangular divisions. Grain controls density/spacing."
+    },
+    {
+      "index": 7,
+      "name": "Dividers",
+      "lineGenerator": "getSegregationLines",
+      "convexPolygonGenerator": "getSegregationPolys",
+      "orientationRange": [
+        0,
+        8
+      ],
+      "grainRange": [
+        0,
+        8
+      ],
+      "constructionSummary": "Partitions that separate the play area, with optional gaps, central openings, rings, spokes, and branches. Grain adjusts gaps/offsets. No filled physics polygons."
+    },
+    {
+      "index": 8,
+      "name": "Containers",
+      "lineGenerator": "getContainerLines",
+      "convexPolygonGenerator": "getContainerPolys",
+      "orientationRange": [
+        0,
+        8
+      ],
+      "grainRange": [
+        0,
+        8
+      ],
+      "constructionSummary": "Open-top container outlines including glass, bowl, funnel, bottle, and related forms. Grain changes wall angle, opening, or curve resolution. No filled physics polygons."
+    }
+  ],
+  "constructionPipeline": [
+    "Select the family by controllerCollection (shape index) and construction variant by controllerChoice (orientation).",
+    "Generate normalized line segments and convex fill/physics polygons using the family's line/polygon generator and grain.",
+    "Apply the family-specific aspect-ratio stretch where the source generator does so.",
+    "Apply size scale=size/62 and center the resulting geometry with margin=(1-scale)/2.",
+    "In the running scene, multiply normalized x/y by scene width/height; use segments as walls and polygons as convex physics/fill shapes.",
+    "Apply gridReflection as a separate post-generation orientation operation."
+  ],
+  "sourceHelpers": [
+    "stretchLines",
+    "stretchPolys",
+    "getRect",
+    "getRectPoly",
+    "getDiamond",
+    "getOctagon",
+    "getSplitLines",
+    "getPath",
+    "centreLinesVertically",
+    "centrePolysVertically"
+  ],
+  "characterOutlineFile": "character-controller-polygons.json"
+}

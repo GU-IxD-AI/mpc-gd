@@ -220,25 +220,39 @@ class GameHandler {
      Retrieves the last saved game if a game name is given.
      */
     
+    private struct SavedGameRecord {
+        let id: String
+        let pack: String
+        let isLocked: Bool
+        let parameters: String
+
+        init?(_ row: NSManagedObject) {
+            guard let id = row.value(forKey: "gameID") as? String,
+                  let pack = row.value(forKey: "gamePackID") as? String,
+                  let isLocked = row.value(forKey: "isLocked") as? Bool,
+                  let parameters = row.value(forKey: "gameParameters") as? String else { return nil }
+            self.id = id
+            self.pack = pack
+            self.isLocked = isLocked
+            self.parameters = parameters
+        }
+    }
+
     static func retrieveGame(_ gameID: String, packID: String) -> (MPCGDGenome?, Bool){
         let appDel = (UIApplication.shared.delegate as! AppDelegate)
         let context = appDel.managedObjectContext
-        let request = NSFetchRequest<NSFetchRequestResult>(entityName: GAMEDBTOKEN)
+        let request = NSFetchRequest<NSManagedObject>(entityName: GAMEDBTOKEN)
         request.returnsObjectsAsFaults = false
         do {
             let savedGames = try context.fetch(request)
             for game in savedGames{
-                let id = (game as AnyObject).value(forKey: "gameID") as! String
-                let pack = (game as AnyObject).value(forKey: "gamePackID") as! String
-                let isLocked = (game as AnyObject).value(forKey: "isLocked") as! Bool
-                if (id == gameID && packID == pack) {
-                    let jsonRepresentation = (game as AnyObject).value(forKey: "gameParameters") as! String
-                    guard let dict = JsonUtils.jsonStringToObject(jsonRepresentation) as? Dictionary<String, AnyObject> else {
+                if let record = SavedGameRecord(game), record.id == gameID, record.pack == packID {
+                    guard let dict = JsonUtils.jsonStringToObject(record.parameters) as? Dictionary<String, AnyObject> else {
                         print("Could not parse saved game parameters for \(gameID)")
-                        return (nil, false)
+                        continue
                     }
                     let game = GameParameters(dict: dict)
-                    return (getMPCGDGenome(game), isLocked)
+                    return (getMPCGDGenome(game), record.isLocked)
                 }
             }
             return (nil, false)
@@ -254,14 +268,14 @@ class GameHandler {
         var games: [(String,String)] = []
         let appDel = (UIApplication.shared.delegate as! AppDelegate)
         let context = appDel.managedObjectContext
-        let request = NSFetchRequest<NSFetchRequestResult>(entityName: GAMEDBTOKEN)
+        let request = NSFetchRequest<NSManagedObject>(entityName: GAMEDBTOKEN)
         request.returnsObjectsAsFaults = false
         do {
             let savedGames = try context.fetch(request)
             for game in savedGames{
-                let name = (game as AnyObject).value(forKey: "gameID") as! String
-                let pack = (game as AnyObject).value(forKey: "gamePackID") as! String
-                games.append((name,pack))
+                if let record = SavedGameRecord(game) {
+                    games.append((record.id, record.pack))
+                }
             }
             return games
         }
@@ -272,27 +286,7 @@ class GameHandler {
         }
     }
     static func retrieveGamePack(_ gamePackID: String) -> [String] {
-        var games: [(String)] = []
-        let appDel = (UIApplication.shared.delegate as! AppDelegate)
-        let context = appDel.managedObjectContext
-        let request = NSFetchRequest<NSFetchRequestResult>(entityName: GAMEDBTOKEN)
-        request.returnsObjectsAsFaults = false
-        do {
-            let savedGames = try context.fetch(request)
-            for game in savedGames{
-                let name = (game as AnyObject).value(forKey: "gameID") as! String
-                let pack = (game as AnyObject).value(forKey: "gamePackID") as! String
-                if pack == gamePackID {
-                    games.append(name)
-                }
-            }
-            return games
-        }
-        catch let error as NSError {
-            print(error.localizedDescription)
-            print("Trouble loading saved game")
-            return []
-        }
+        return retrieveGameNames().filter { $0.1 == gamePackID }.map { $0.0 }
     }
 }
 

@@ -1,0 +1,4121 @@
+{
+  "format": "mpcgd-colour-tables",
+  "formatVersion": 1,
+  "sources": [
+    "Engine/ControllerColours.csv",
+    "Engine/NamedColours.csv",
+    "MPCGDGenome.getGridShades"
+  ],
+  "controllerColours": {
+    "note": "Per character, ordered most-frequent opaque colour first. Only the first is read at runtime (artImageColour, ball outline, explosions). Remaining entries are visual companions for ports.",
+    "characters": [
+      {
+        "collectionName": "Animals",
+        "characterName": "Bird",
+        "colours": [
+          [
+            129,
+            106,
+            86
+          ],
+          [
+            155,
+            155,
+            155
+          ],
+          [
+            33,
+            21,
+            11
+          ],
+          [
+            248,
+            180,
+            28
+          ]
+        ]
+      },
+      {
+        "collectionName": "Animals",
+        "characterName": "Boar",
+        "colours": [
+          [
+            217,
+            158,
+            130
+          ],
+          [
+            193,
+            105,
+            79
+          ],
+          [
+            41,
+            47,
+            51
+          ],
+          [
+            225,
+            232,
+            237
+          ]
+        ]
+      },
+      {
+        "collectionName": "Animals",
+        "characterName": "Elephant",
+        "colours": [
+          [
+            153,
+            170,
+            181
+          ],
+          [
+            41,
+            47,
+            51
+          ]
+        ]
+      },
+      {
+        "collectionName": "Animals",
+        "characterName": "Fish",
+        "colours": [
+          [
+            255,
+            204,
+            77
+          ],
+          [
+            244,
+            144,
+            11
+          ],
+          [
+            41,
+            47,
+            51
+          ],
+          [
+            255,
+            172,
+            51
+          ]
+        ]
+      },
+      {
+        "collectionName": "Animals",
+        "characterName": "Frog",
+        "colours": [
+          [
+            126,
+            211,
+            33
+          ],
+          [
+            248,
+            231,
+            28
+          ],
+          [
+            255,
+            255,
+            255
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "collectionName": "Animals",
+        "characterName": "Koala",
+        "colours": [
+          [
+            153,
+            170,
+            181
+          ],
+          [
+            102,
+            117,
+            127
+          ]
+        ]
+      },
+      {
+        "collectionName": "Animals",
+        "characterName": "Monkey",
+        "colours": [
+          [
+            191,
+            105,
+            82
+          ],
+          [
+            215,
+            158,
+            132
+          ],
+          [
+            41,
+            47,
+            51
+          ]
+        ]
+      },
+      {
+        "collectionName": "Animals",
+        "characterName": "Octopus",
+        "colours": [
+          [
+            146,
+            102,
+            204
+          ]
+        ]
+      },
+      {
+        "collectionName": "Animals",
+        "characterName": "Panda",
+        "colours": [
+          [
+            238,
+            238,
+            238
+          ],
+          [
+            39,
+            43,
+            43
+          ],
+          [
+            102,
+            117,
+            127
+          ]
+        ]
+      },
+      {
+        "collectionName": "Bugs",
+        "characterName": "Ant",
+        "colours": [
+          [
+            41,
+            47,
+            51
+          ]
+        ]
+      },
+      {
+        "collectionName": "Bugs",
+        "characterName": "Bee",
+        "colours": [
+          [
+            139,
+            148,
+            146
+          ],
+          [
+            255,
+            232,
+            0
+          ],
+          [
+            241,
+            240,
+            146
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "collectionName": "Bugs",
+        "characterName": "Butterfly",
+        "colours": [
+          [
+            181,
+            35,
+            245
+          ],
+          [
+            228,
+            175,
+            251
+          ],
+          [
+            122,
+            15,
+            170
+          ]
+        ]
+      },
+      {
+        "collectionName": "Bugs",
+        "characterName": "Caterpillar",
+        "colours": [
+          [
+            146,
+            102,
+            204
+          ],
+          [
+            116,
+            78,
+            170
+          ],
+          [
+            170,
+            141,
+            216
+          ]
+        ]
+      },
+      {
+        "collectionName": "Bugs",
+        "characterName": "Dragonfly",
+        "colours": [
+          [
+            57,
+            181,
+            74
+          ],
+          [
+            140,
+            198,
+            63
+          ],
+          [
+            29,
+            29,
+            27
+          ]
+        ]
+      },
+      {
+        "collectionName": "Bugs",
+        "characterName": "Housefly",
+        "colours": [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "collectionName": "Bugs",
+        "characterName": "Ladybird",
+        "colours": [
+          [
+            213,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            255,
+            255,
+            255
+          ]
+        ]
+      },
+      {
+        "collectionName": "Bugs",
+        "characterName": "Snail",
+        "colours": [
+          [
+            170,
+            141,
+            216
+          ],
+          [
+            255,
+            172,
+            51
+          ],
+          [
+            146,
+            102,
+            204
+          ],
+          [
+            255,
+            204,
+            77
+          ]
+        ]
+      },
+      {
+        "collectionName": "Bugs",
+        "characterName": "Spider",
+        "colours": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            208,
+            2,
+            27
+          ]
+        ]
+      },
+      {
+        "collectionName": "Farmyard",
+        "characterName": "Bunny",
+        "colours": [
+          [
+            153,
+            170,
+            181
+          ],
+          [
+            244,
+            171,
+            186
+          ]
+        ]
+      },
+      {
+        "collectionName": "Farmyard",
+        "characterName": "Cat",
+        "colours": [
+          [
+            255,
+            203,
+            78
+          ],
+          [
+            242,
+            143,
+            32
+          ],
+          [
+            250,
+            170,
+            53
+          ],
+          [
+            42,
+            47,
+            51
+          ]
+        ]
+      },
+      {
+        "collectionName": "Farmyard",
+        "characterName": "Chick",
+        "colours": [
+          [
+            255,
+            204,
+            77
+          ],
+          [
+            244,
+            144,
+            12
+          ],
+          [
+            102,
+            33,
+            19
+          ]
+        ]
+      },
+      {
+        "collectionName": "Farmyard",
+        "characterName": "Chicken",
+        "colours": [
+          [
+            225,
+            232,
+            237
+          ],
+          [
+            221,
+            46,
+            68
+          ],
+          [
+            255,
+            172,
+            51
+          ]
+        ]
+      },
+      {
+        "collectionName": "Farmyard",
+        "characterName": "Cow",
+        "colours": [
+          [
+            204,
+            214,
+            221
+          ],
+          [
+            153,
+            170,
+            181
+          ],
+          [
+            255,
+            232,
+            182
+          ],
+          [
+            39,
+            43,
+            43
+          ]
+        ]
+      },
+      {
+        "collectionName": "Farmyard",
+        "characterName": "Dog",
+        "colours": [
+          [
+            174,
+            92,
+            22
+          ],
+          [
+            39,
+            43,
+            43
+          ]
+        ]
+      },
+      {
+        "collectionName": "Farmyard",
+        "characterName": "Hamster",
+        "colours": [
+          [
+            255,
+            204,
+            77
+          ],
+          [
+            234,
+            89,
+            110
+          ]
+        ]
+      },
+      {
+        "collectionName": "Farmyard",
+        "characterName": "Horse",
+        "colours": [
+          [
+            193,
+            105,
+            79
+          ],
+          [
+            217,
+            158,
+            130
+          ],
+          [
+            102,
+            33,
+            19
+          ],
+          [
+            41,
+            47,
+            51
+          ]
+        ]
+      },
+      {
+        "collectionName": "Farmyard",
+        "characterName": "Pig",
+        "colours": [
+          [
+            244,
+            171,
+            186
+          ],
+          [
+            234,
+            89,
+            110
+          ],
+          [
+            41,
+            47,
+            51
+          ]
+        ]
+      },
+      {
+        "collectionName": "Fruit",
+        "characterName": "Apple",
+        "colours": [
+          [
+            119,
+            178,
+            85
+          ],
+          [
+            62,
+            114,
+            29
+          ],
+          [
+            102,
+            33,
+            19
+          ]
+        ]
+      },
+      {
+        "collectionName": "Fruit",
+        "characterName": "Grapes",
+        "colours": [
+          [
+            146,
+            102,
+            204
+          ],
+          [
+            170,
+            141,
+            216
+          ],
+          [
+            119,
+            178,
+            85
+          ]
+        ]
+      },
+      {
+        "collectionName": "Fruit",
+        "characterName": "Lemon",
+        "colours": [
+          [
+            255,
+            204,
+            77
+          ],
+          [
+            119,
+            178,
+            85
+          ],
+          [
+            92,
+            145,
+            59
+          ]
+        ]
+      },
+      {
+        "collectionName": "Fruit",
+        "characterName": "Melon",
+        "colours": [
+          [
+            119,
+            178,
+            85
+          ],
+          [
+            166,
+            211,
+            136
+          ],
+          [
+            92,
+            145,
+            59
+          ]
+        ]
+      },
+      {
+        "collectionName": "Fruit",
+        "characterName": "Orange",
+        "colours": [
+          [
+            244,
+            144,
+            12
+          ],
+          [
+            92,
+            145,
+            59
+          ],
+          [
+            102,
+            33,
+            19
+          ]
+        ]
+      },
+      {
+        "collectionName": "Fruit",
+        "characterName": "Peach",
+        "colours": [
+          [
+            255,
+            136,
+            108
+          ],
+          [
+            119,
+            178,
+            85
+          ]
+        ]
+      },
+      {
+        "collectionName": "Fruit",
+        "characterName": "Pear",
+        "colours": [
+          [
+            166,
+            211,
+            136
+          ],
+          [
+            102,
+            33,
+            19
+          ]
+        ]
+      },
+      {
+        "collectionName": "Fruit",
+        "characterName": "Pineapple",
+        "colours": [
+          [
+            92,
+            145,
+            59
+          ]
+        ]
+      },
+      {
+        "collectionName": "Fruit",
+        "characterName": "Strawberry",
+        "colours": [
+          [
+            190,
+            25,
+            49
+          ],
+          [
+            119,
+            178,
+            85
+          ],
+          [
+            244,
+            171,
+            186
+          ]
+        ]
+      },
+      {
+        "collectionName": "Plants",
+        "characterName": "Blossom",
+        "colours": [
+          [
+            244,
+            171,
+            186
+          ],
+          [
+            234,
+            89,
+            110
+          ],
+          [
+            255,
+            204,
+            77
+          ],
+          [
+            255,
+            255,
+            255
+          ]
+        ]
+      },
+      {
+        "collectionName": "Plants",
+        "characterName": "Branch",
+        "colours": [
+          [
+            119,
+            178,
+            85
+          ],
+          [
+            166,
+            211,
+            136
+          ],
+          [
+            160,
+            98,
+            83
+          ],
+          [
+            92,
+            145,
+            59
+          ]
+        ]
+      },
+      {
+        "collectionName": "Plants",
+        "characterName": "Clover",
+        "colours": [
+          [
+            119,
+            178,
+            85
+          ]
+        ]
+      },
+      {
+        "collectionName": "Plants",
+        "characterName": "Dandelion",
+        "colours": [
+          [
+            255,
+            255,
+            255
+          ]
+        ]
+      },
+      {
+        "collectionName": "Plants",
+        "characterName": "Leaf",
+        "colours": [
+          [
+            166,
+            211,
+            136
+          ],
+          [
+            119,
+            178,
+            85
+          ]
+        ]
+      },
+      {
+        "collectionName": "Plants",
+        "characterName": "Maple leaf",
+        "colours": [
+          [
+            221,
+            46,
+            68
+          ]
+        ]
+      },
+      {
+        "collectionName": "Plants",
+        "characterName": "Mushroom",
+        "colours": [
+          [
+            221,
+            46,
+            68
+          ],
+          [
+            244,
+            171,
+            186
+          ]
+        ]
+      },
+      {
+        "collectionName": "Plants",
+        "characterName": "Pine cone",
+        "colours": [
+          [
+            132,
+            86,
+            56
+          ],
+          [
+            73,
+            34,
+            19
+          ]
+        ]
+      },
+      {
+        "collectionName": "Plants",
+        "characterName": "Sunflower",
+        "colours": [
+          [
+            255,
+            203,
+            74
+          ],
+          [
+            115,
+            39,
+            0
+          ],
+          [
+            248,
+            194,
+            59
+          ],
+          [
+            234,
+            181,
+            49
+          ]
+        ]
+      },
+      {
+        "collectionName": "Space",
+        "characterName": "Alien",
+        "colours": [
+          [
+            204,
+            214,
+            221
+          ],
+          [
+            41,
+            47,
+            51
+          ]
+        ]
+      },
+      {
+        "collectionName": "Space",
+        "characterName": "Earth",
+        "colours": [
+          [
+            92,
+            145,
+            59
+          ],
+          [
+            136,
+            201,
+            249
+          ]
+        ]
+      },
+      {
+        "collectionName": "Space",
+        "characterName": "Moon",
+        "colours": [
+          [
+            204,
+            214,
+            221
+          ],
+          [
+            184,
+            197,
+            205
+          ]
+        ]
+      },
+      {
+        "collectionName": "Space",
+        "characterName": "Planet",
+        "colours": [
+          [
+            255,
+            167,
+            112
+          ],
+          [
+            118,
+            173,
+            200
+          ],
+          [
+            124,
+            180,
+            207
+          ]
+        ]
+      },
+      {
+        "collectionName": "Space",
+        "characterName": "Rocket",
+        "colours": [
+          [
+            85,
+            172,
+            238
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            160,
+            4,
+            30
+          ]
+        ]
+      },
+      {
+        "collectionName": "Space",
+        "characterName": "Satellite",
+        "colours": [
+          [
+            208,
+            208,
+            208
+          ],
+          [
+            148,
+            152,
+            155
+          ]
+        ]
+      },
+      {
+        "collectionName": "Space",
+        "characterName": "Star",
+        "colours": [
+          [
+            255,
+            204,
+            77
+          ]
+        ]
+      },
+      {
+        "collectionName": "Space",
+        "characterName": "Sun",
+        "colours": [
+          [
+            255,
+            204,
+            77
+          ],
+          [
+            244,
+            144,
+            12
+          ]
+        ]
+      },
+      {
+        "collectionName": "Space",
+        "characterName": "UFO",
+        "colours": [
+          [
+            90,
+            139,
+            186
+          ],
+          [
+            197,
+            215,
+            234
+          ]
+        ]
+      },
+      {
+        "collectionName": "Sport",
+        "characterName": "Baseball",
+        "colours": [
+          [
+            225,
+            232,
+            237
+          ],
+          [
+            221,
+            46,
+            68
+          ],
+          [
+            179,
+            190,
+            196
+          ]
+        ]
+      },
+      {
+        "collectionName": "Sport",
+        "characterName": "Basketball",
+        "colours": [
+          [
+            244,
+            144,
+            12
+          ],
+          [
+            35,
+            31,
+            32
+          ],
+          [
+            177,
+            108,
+            18
+          ]
+        ]
+      },
+      {
+        "collectionName": "Sport",
+        "characterName": "Beachball",
+        "colours": [
+          [
+            248,
+            231,
+            28
+          ],
+          [
+            208,
+            2,
+            27
+          ],
+          [
+            8,
+            72,
+            154
+          ]
+        ]
+      },
+      {
+        "collectionName": "Sport",
+        "characterName": "Football",
+        "colours": [
+          [
+            102,
+            33,
+            19
+          ]
+        ]
+      },
+      {
+        "collectionName": "Sport",
+        "characterName": "Rugby ball",
+        "colours": [
+          [
+            225,
+            232,
+            237
+          ],
+          [
+            59,
+            136,
+            195
+          ]
+        ]
+      },
+      {
+        "collectionName": "Sport",
+        "characterName": "Shuttlecock",
+        "colours": [
+          [
+            232,
+            232,
+            232
+          ],
+          [
+            237,
+            76,
+            92
+          ]
+        ]
+      },
+      {
+        "collectionName": "Sport",
+        "characterName": "Soccer ball",
+        "colours": [
+          [
+            41,
+            47,
+            51
+          ],
+          [
+            245,
+            248,
+            250
+          ],
+          [
+            204,
+            214,
+            221
+          ]
+        ]
+      },
+      {
+        "collectionName": "Sport",
+        "characterName": "Tennis ball",
+        "colours": [
+          [
+            119,
+            178,
+            85
+          ],
+          [
+            166,
+            211,
+            136
+          ],
+          [
+            255,
+            255,
+            255
+          ]
+        ]
+      },
+      {
+        "collectionName": "Sport",
+        "characterName": "Volleyball",
+        "colours": [
+          [
+            232,
+            232,
+            232
+          ],
+          [
+            178,
+            193,
+            192
+          ]
+        ]
+      },
+      {
+        "collectionName": "Vehicles",
+        "characterName": "Aeroplane",
+        "colours": [
+          [
+            190,
+            25,
+            49
+          ],
+          [
+            204,
+            214,
+            221
+          ],
+          [
+            234,
+            89,
+            110
+          ],
+          [
+            102,
+            117,
+            127
+          ]
+        ]
+      },
+      {
+        "collectionName": "Vehicles",
+        "characterName": "Air rescue",
+        "colours": [
+          [
+            208,
+            2,
+            27
+          ],
+          [
+            183,
+            216,
+            252
+          ],
+          [
+            153,
+            195,
+            243
+          ]
+        ]
+      },
+      {
+        "collectionName": "Vehicles",
+        "characterName": "Balloon",
+        "colours": [
+          [
+            225,
+            91,
+            16
+          ],
+          [
+            93,
+            190,
+            186
+          ]
+        ]
+      },
+      {
+        "collectionName": "Vehicles",
+        "characterName": "Drone",
+        "colours": [
+          [
+            204,
+            204,
+            204
+          ],
+          [
+            255,
+            159,
+            0
+          ]
+        ]
+      },
+      {
+        "collectionName": "Vehicles",
+        "characterName": "Hang glider",
+        "colours": [
+          [
+            9,
+            0,
+            212
+          ],
+          [
+            252,
+            238,
+            33
+          ],
+          [
+            29,
+            29,
+            27
+          ]
+        ]
+      },
+      {
+        "collectionName": "Vehicles",
+        "characterName": "Helicopter",
+        "colours": [
+          [
+            59,
+            136,
+            195
+          ],
+          [
+            255,
+            204,
+            77
+          ],
+          [
+            153,
+            170,
+            181
+          ],
+          [
+            102,
+            117,
+            127
+          ]
+        ]
+      },
+      {
+        "collectionName": "Vehicles",
+        "characterName": "Jet",
+        "colours": [
+          [
+            218,
+            227,
+            234
+          ],
+          [
+            66,
+            173,
+            226
+          ]
+        ]
+      },
+      {
+        "collectionName": "Vehicles",
+        "characterName": "Paper plane",
+        "colours": [
+          [
+            180,
+            201,
+            227
+          ],
+          [
+            255,
+            255,
+            255
+          ]
+        ]
+      },
+      {
+        "collectionName": "Vehicles",
+        "characterName": "Zeppelin",
+        "colours": [
+          [
+            144,
+            143,
+            178
+          ],
+          [
+            153,
+            0,
+            51
+          ]
+        ]
+      },
+      {
+        "collectionName": "Weather",
+        "characterName": "Cloud",
+        "colours": [
+          [
+            255,
+            255,
+            254
+          ]
+        ]
+      },
+      {
+        "collectionName": "Weather",
+        "characterName": "Fireball",
+        "colours": [
+          [
+            244,
+            144,
+            12
+          ]
+        ]
+      },
+      {
+        "collectionName": "Weather",
+        "characterName": "Lightning",
+        "colours": [
+          [
+            255,
+            206,
+            49
+          ]
+        ]
+      },
+      {
+        "collectionName": "Weather",
+        "characterName": "Raincloud",
+        "colours": [
+          [
+            155,
+            155,
+            155
+          ]
+        ]
+      },
+      {
+        "collectionName": "Weather",
+        "characterName": "Raindrop",
+        "colours": [
+          [
+            93,
+            173,
+            236
+          ]
+        ]
+      },
+      {
+        "collectionName": "Weather",
+        "characterName": "Snowflake",
+        "colours": [
+          [
+            238,
+            255,
+            255
+          ]
+        ]
+      },
+      {
+        "collectionName": "Weather",
+        "characterName": "Tornado",
+        "colours": [
+          [
+            200,
+            217,
+            216
+          ],
+          [
+            151,
+            163,
+            162
+          ],
+          [
+            255,
+            255,
+            255
+          ]
+        ]
+      },
+      {
+        "collectionName": "Weather",
+        "characterName": "Umbrella",
+        "colours": [
+          [
+            237,
+            119,
+            168
+          ],
+          [
+            96,
+            212,
+            224
+          ]
+        ]
+      },
+      {
+        "collectionName": "Weather",
+        "characterName": "Wind",
+        "colours": [
+          [
+            124,
+            167,
+            191
+          ]
+        ]
+      }
+    ]
+  },
+  "namedColours": [
+    {
+      "name": "IndianRed",
+      "rgba": [
+        205,
+        92,
+        92,
+        255
+      ]
+    },
+    {
+      "name": "LightCoral",
+      "rgba": [
+        240,
+        128,
+        128,
+        255
+      ]
+    },
+    {
+      "name": "Salmon",
+      "rgba": [
+        250,
+        128,
+        114,
+        255
+      ]
+    },
+    {
+      "name": "DarkSalmon",
+      "rgba": [
+        233,
+        150,
+        122,
+        255
+      ]
+    },
+    {
+      "name": "LightSalmon",
+      "rgba": [
+        255,
+        160,
+        122,
+        255
+      ]
+    },
+    {
+      "name": "Crimson",
+      "rgba": [
+        220,
+        20,
+        60,
+        255
+      ]
+    },
+    {
+      "name": "Red",
+      "rgba": [
+        255,
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "FireBrick",
+      "rgba": [
+        178,
+        34,
+        34,
+        255
+      ]
+    },
+    {
+      "name": "DarkRed",
+      "rgba": [
+        139,
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "Pink",
+      "rgba": [
+        255,
+        192,
+        203,
+        255
+      ]
+    },
+    {
+      "name": "LightPink",
+      "rgba": [
+        255,
+        182,
+        193,
+        255
+      ]
+    },
+    {
+      "name": "HotPink",
+      "rgba": [
+        255,
+        105,
+        180,
+        255
+      ]
+    },
+    {
+      "name": "DeepPink",
+      "rgba": [
+        255,
+        20,
+        147,
+        255
+      ]
+    },
+    {
+      "name": "MediumVioletRed",
+      "rgba": [
+        199,
+        21,
+        133,
+        255
+      ]
+    },
+    {
+      "name": "PaleVioletRed",
+      "rgba": [
+        219,
+        112,
+        147,
+        255
+      ]
+    },
+    {
+      "name": "Coral",
+      "rgba": [
+        255,
+        127,
+        80,
+        255
+      ]
+    },
+    {
+      "name": "Tomato",
+      "rgba": [
+        255,
+        99,
+        71,
+        255
+      ]
+    },
+    {
+      "name": "OrangeRed",
+      "rgba": [
+        255,
+        69,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "DarkOrange",
+      "rgba": [
+        255,
+        140,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "Orange",
+      "rgba": [
+        255,
+        165,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "Gold",
+      "rgba": [
+        255,
+        215,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "Yellow",
+      "rgba": [
+        255,
+        255,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "LightYellow",
+      "rgba": [
+        255,
+        255,
+        224,
+        255
+      ]
+    },
+    {
+      "name": "LemonChiffon",
+      "rgba": [
+        255,
+        250,
+        205,
+        255
+      ]
+    },
+    {
+      "name": "LightGoldenrodYellow",
+      "rgba": [
+        250,
+        250,
+        210,
+        255
+      ]
+    },
+    {
+      "name": "PapayaWhip",
+      "rgba": [
+        255,
+        239,
+        213,
+        255
+      ]
+    },
+    {
+      "name": "Moccasin",
+      "rgba": [
+        255,
+        228,
+        181,
+        255
+      ]
+    },
+    {
+      "name": "PeachPuff",
+      "rgba": [
+        255,
+        218,
+        185,
+        255
+      ]
+    },
+    {
+      "name": "PaleGoldenrod",
+      "rgba": [
+        238,
+        232,
+        170,
+        255
+      ]
+    },
+    {
+      "name": "Khaki",
+      "rgba": [
+        240,
+        230,
+        140,
+        255
+      ]
+    },
+    {
+      "name": "DarkKhaki",
+      "rgba": [
+        189,
+        183,
+        107,
+        255
+      ]
+    },
+    {
+      "name": "Lavender",
+      "rgba": [
+        230,
+        230,
+        250,
+        255
+      ]
+    },
+    {
+      "name": "Thistle",
+      "rgba": [
+        216,
+        191,
+        216,
+        255
+      ]
+    },
+    {
+      "name": "Plum",
+      "rgba": [
+        221,
+        160,
+        221,
+        255
+      ]
+    },
+    {
+      "name": "Violet",
+      "rgba": [
+        238,
+        130,
+        238,
+        255
+      ]
+    },
+    {
+      "name": "Orchid",
+      "rgba": [
+        218,
+        112,
+        214,
+        255
+      ]
+    },
+    {
+      "name": "Fuchsia",
+      "rgba": [
+        255,
+        0,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "Magenta",
+      "rgba": [
+        255,
+        0,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "MediumOrchid",
+      "rgba": [
+        186,
+        85,
+        211,
+        255
+      ]
+    },
+    {
+      "name": "MediumPurple",
+      "rgba": [
+        147,
+        112,
+        219,
+        255
+      ]
+    },
+    {
+      "name": "Amethyst",
+      "rgba": [
+        153,
+        102,
+        204,
+        255
+      ]
+    },
+    {
+      "name": "BlueViolet",
+      "rgba": [
+        138,
+        43,
+        226,
+        255
+      ]
+    },
+    {
+      "name": "DarkViolet",
+      "rgba": [
+        148,
+        0,
+        211,
+        255
+      ]
+    },
+    {
+      "name": "DarkOrchid",
+      "rgba": [
+        153,
+        50,
+        204,
+        255
+      ]
+    },
+    {
+      "name": "DarkMagenta",
+      "rgba": [
+        139,
+        0,
+        139,
+        255
+      ]
+    },
+    {
+      "name": "Purple",
+      "rgba": [
+        128,
+        0,
+        128,
+        255
+      ]
+    },
+    {
+      "name": "Indigo",
+      "rgba": [
+        75,
+        0,
+        130,
+        255
+      ]
+    },
+    {
+      "name": "SlateBlue",
+      "rgba": [
+        106,
+        90,
+        205,
+        255
+      ]
+    },
+    {
+      "name": "DarkSlateBlue",
+      "rgba": [
+        72,
+        61,
+        139,
+        255
+      ]
+    },
+    {
+      "name": "GreenYellow",
+      "rgba": [
+        173,
+        255,
+        47,
+        255
+      ]
+    },
+    {
+      "name": "Chartreuse",
+      "rgba": [
+        127,
+        255,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "LawnGreen",
+      "rgba": [
+        124,
+        252,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "Lime",
+      "rgba": [
+        0,
+        255,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "LimeGreen",
+      "rgba": [
+        50,
+        205,
+        50,
+        255
+      ]
+    },
+    {
+      "name": "PaleGreen",
+      "rgba": [
+        152,
+        251,
+        152,
+        255
+      ]
+    },
+    {
+      "name": "LightGreen",
+      "rgba": [
+        144,
+        238,
+        144,
+        255
+      ]
+    },
+    {
+      "name": "MediumSpringGreen",
+      "rgba": [
+        0,
+        250,
+        154,
+        255
+      ]
+    },
+    {
+      "name": "SpringGreen",
+      "rgba": [
+        0,
+        255,
+        127,
+        255
+      ]
+    },
+    {
+      "name": "MediumSeaGreen",
+      "rgba": [
+        60,
+        179,
+        113,
+        255
+      ]
+    },
+    {
+      "name": "SeaGreen",
+      "rgba": [
+        46,
+        139,
+        87,
+        255
+      ]
+    },
+    {
+      "name": "ForestGreen",
+      "rgba": [
+        34,
+        139,
+        34,
+        255
+      ]
+    },
+    {
+      "name": "Green",
+      "rgba": [
+        0,
+        128,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "DarkGreen",
+      "rgba": [
+        0,
+        100,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "YellowGreen",
+      "rgba": [
+        154,
+        205,
+        50,
+        255
+      ]
+    },
+    {
+      "name": "OliveDrab",
+      "rgba": [
+        107,
+        142,
+        35,
+        255
+      ]
+    },
+    {
+      "name": "Olive",
+      "rgba": [
+        128,
+        128,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "DarkOliveGreen",
+      "rgba": [
+        85,
+        107,
+        47,
+        255
+      ]
+    },
+    {
+      "name": "MediumAquamarine",
+      "rgba": [
+        102,
+        205,
+        170,
+        255
+      ]
+    },
+    {
+      "name": "DarkSeaGreen",
+      "rgba": [
+        143,
+        188,
+        143,
+        255
+      ]
+    },
+    {
+      "name": "LightSeaGreen",
+      "rgba": [
+        32,
+        178,
+        170,
+        255
+      ]
+    },
+    {
+      "name": "DarkCyan",
+      "rgba": [
+        0,
+        139,
+        139,
+        255
+      ]
+    },
+    {
+      "name": "Teal",
+      "rgba": [
+        0,
+        128,
+        128,
+        255
+      ]
+    },
+    {
+      "name": "Aqua",
+      "rgba": [
+        0,
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "Cyan",
+      "rgba": [
+        0,
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "LightCyan",
+      "rgba": [
+        224,
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "PaleTurquoise",
+      "rgba": [
+        175,
+        238,
+        238,
+        255
+      ]
+    },
+    {
+      "name": "Aquamarine",
+      "rgba": [
+        127,
+        255,
+        212,
+        255
+      ]
+    },
+    {
+      "name": "Turquoise",
+      "rgba": [
+        64,
+        224,
+        208,
+        255
+      ]
+    },
+    {
+      "name": "MediumTurquoise",
+      "rgba": [
+        72,
+        209,
+        204,
+        255
+      ]
+    },
+    {
+      "name": "DarkTurquoise",
+      "rgba": [
+        0,
+        206,
+        209,
+        255
+      ]
+    },
+    {
+      "name": "CadetBlue",
+      "rgba": [
+        95,
+        158,
+        160,
+        255
+      ]
+    },
+    {
+      "name": "SteelBlue",
+      "rgba": [
+        70,
+        130,
+        180,
+        255
+      ]
+    },
+    {
+      "name": "LightSteelBlue",
+      "rgba": [
+        176,
+        196,
+        222,
+        255
+      ]
+    },
+    {
+      "name": "PowderBlue",
+      "rgba": [
+        176,
+        224,
+        230,
+        255
+      ]
+    },
+    {
+      "name": "LightBlue",
+      "rgba": [
+        173,
+        216,
+        230,
+        255
+      ]
+    },
+    {
+      "name": "SkyBlue",
+      "rgba": [
+        135,
+        206,
+        235,
+        255
+      ]
+    },
+    {
+      "name": "LightSkyBlue",
+      "rgba": [
+        135,
+        206,
+        250,
+        255
+      ]
+    },
+    {
+      "name": "DeepSkyBlue",
+      "rgba": [
+        0,
+        191,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "DodgerBlue",
+      "rgba": [
+        30,
+        144,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "CornflowerBlue",
+      "rgba": [
+        100,
+        149,
+        237,
+        255
+      ]
+    },
+    {
+      "name": "MediumSlateBlue",
+      "rgba": [
+        123,
+        104,
+        238,
+        255
+      ]
+    },
+    {
+      "name": "RoyalBlue",
+      "rgba": [
+        65,
+        105,
+        225,
+        255
+      ]
+    },
+    {
+      "name": "Blue",
+      "rgba": [
+        0,
+        0,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "MediumBlue",
+      "rgba": [
+        0,
+        0,
+        205,
+        255
+      ]
+    },
+    {
+      "name": "DarkBlue",
+      "rgba": [
+        0,
+        0,
+        139,
+        255
+      ]
+    },
+    {
+      "name": "Navy",
+      "rgba": [
+        0,
+        0,
+        128,
+        255
+      ]
+    },
+    {
+      "name": "MidnightBlue",
+      "rgba": [
+        25,
+        25,
+        112,
+        255
+      ]
+    },
+    {
+      "name": "Cornsilk",
+      "rgba": [
+        255,
+        248,
+        220,
+        255
+      ]
+    },
+    {
+      "name": "BlanchedAlmond",
+      "rgba": [
+        255,
+        235,
+        205,
+        255
+      ]
+    },
+    {
+      "name": "Bisque",
+      "rgba": [
+        255,
+        228,
+        196,
+        255
+      ]
+    },
+    {
+      "name": "NavajoWhite",
+      "rgba": [
+        255,
+        222,
+        173,
+        255
+      ]
+    },
+    {
+      "name": "Wheat",
+      "rgba": [
+        245,
+        222,
+        179,
+        255
+      ]
+    },
+    {
+      "name": "BurlyWood",
+      "rgba": [
+        222,
+        184,
+        135,
+        255
+      ]
+    },
+    {
+      "name": "Tan",
+      "rgba": [
+        210,
+        180,
+        140,
+        255
+      ]
+    },
+    {
+      "name": "RosyBrown",
+      "rgba": [
+        188,
+        143,
+        143,
+        255
+      ]
+    },
+    {
+      "name": "SandyBrown",
+      "rgba": [
+        244,
+        164,
+        96,
+        255
+      ]
+    },
+    {
+      "name": "Goldenrod",
+      "rgba": [
+        218,
+        165,
+        32,
+        255
+      ]
+    },
+    {
+      "name": "DarkGoldenrod",
+      "rgba": [
+        184,
+        134,
+        11,
+        255
+      ]
+    },
+    {
+      "name": "Peru",
+      "rgba": [
+        205,
+        133,
+        63,
+        255
+      ]
+    },
+    {
+      "name": "Chocolate",
+      "rgba": [
+        210,
+        105,
+        30,
+        255
+      ]
+    },
+    {
+      "name": "SaddleBrown",
+      "rgba": [
+        139,
+        69,
+        19,
+        255
+      ]
+    },
+    {
+      "name": "Sienna",
+      "rgba": [
+        160,
+        82,
+        45,
+        255
+      ]
+    },
+    {
+      "name": "Brown",
+      "rgba": [
+        165,
+        42,
+        42,
+        255
+      ]
+    },
+    {
+      "name": "Maroon",
+      "rgba": [
+        128,
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "White",
+      "rgba": [
+        255,
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "Snow",
+      "rgba": [
+        255,
+        250,
+        250,
+        255
+      ]
+    },
+    {
+      "name": "Honeydew",
+      "rgba": [
+        240,
+        255,
+        240,
+        255
+      ]
+    },
+    {
+      "name": "MintCream",
+      "rgba": [
+        245,
+        255,
+        250,
+        255
+      ]
+    },
+    {
+      "name": "Azure",
+      "rgba": [
+        240,
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "AliceBlue",
+      "rgba": [
+        240,
+        248,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "GhostWhite",
+      "rgba": [
+        248,
+        248,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "WhiteSmoke",
+      "rgba": [
+        245,
+        245,
+        245,
+        255
+      ]
+    },
+    {
+      "name": "Seashell",
+      "rgba": [
+        255,
+        245,
+        238,
+        255
+      ]
+    },
+    {
+      "name": "Beige",
+      "rgba": [
+        245,
+        245,
+        220,
+        255
+      ]
+    },
+    {
+      "name": "OldLace",
+      "rgba": [
+        253,
+        245,
+        230,
+        255
+      ]
+    },
+    {
+      "name": "FloralWhite",
+      "rgba": [
+        255,
+        250,
+        240,
+        255
+      ]
+    },
+    {
+      "name": "Ivory",
+      "rgba": [
+        255,
+        255,
+        240,
+        255
+      ]
+    },
+    {
+      "name": "AntiqueWhite",
+      "rgba": [
+        250,
+        235,
+        215,
+        255
+      ]
+    },
+    {
+      "name": "Linen",
+      "rgba": [
+        250,
+        240,
+        230,
+        255
+      ]
+    },
+    {
+      "name": "LavenderBlush",
+      "rgba": [
+        255,
+        240,
+        245,
+        255
+      ]
+    },
+    {
+      "name": "MistyRose",
+      "rgba": [
+        255,
+        228,
+        225,
+        255
+      ]
+    },
+    {
+      "name": "Gainsboro",
+      "rgba": [
+        220,
+        220,
+        220,
+        255
+      ]
+    },
+    {
+      "name": "LightGray",
+      "rgba": [
+        211,
+        211,
+        211,
+        255
+      ]
+    },
+    {
+      "name": "Silver",
+      "rgba": [
+        192,
+        192,
+        192,
+        255
+      ]
+    },
+    {
+      "name": "DarkGray",
+      "rgba": [
+        169,
+        169,
+        169,
+        255
+      ]
+    },
+    {
+      "name": "Gray",
+      "rgba": [
+        128,
+        128,
+        128,
+        255
+      ]
+    },
+    {
+      "name": "DimGray",
+      "rgba": [
+        105,
+        105,
+        105,
+        255
+      ]
+    },
+    {
+      "name": "LightSlateGray",
+      "rgba": [
+        119,
+        136,
+        153,
+        255
+      ]
+    },
+    {
+      "name": "SlateGray",
+      "rgba": [
+        112,
+        128,
+        144,
+        255
+      ]
+    },
+    {
+      "name": "DarkSlateGray",
+      "rgba": [
+        47,
+        79,
+        79,
+        255
+      ]
+    },
+    {
+      "name": "Black",
+      "rgba": [
+        0,
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "Transparent",
+      "rgba": [
+        255,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "gridShades": {
+    "note": "gridColour 0-7 select named shades; gridColour 8 is a neutral grayscale ramp. gridShade indexes the nine entries.",
+    "tables": [
+      {
+        "gridColour": 0,
+        "shades": [
+          {
+            "shade": 0,
+            "name": "Black",
+            "rgba": [
+              0,
+              0,
+              0,
+              255
+            ],
+            "normalised": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 1,
+            "name": "DarkViolet",
+            "rgba": [
+              148,
+              0,
+              211,
+              255
+            ],
+            "normalised": [
+              0.580392,
+              0.0,
+              0.827451,
+              1.0
+            ]
+          },
+          {
+            "shade": 2,
+            "name": "DarkBlue",
+            "rgba": [
+              0,
+              0,
+              139,
+              255
+            ],
+            "normalised": [
+              0.0,
+              0.0,
+              0.545098,
+              1.0
+            ]
+          },
+          {
+            "shade": 3,
+            "name": "DarkSlateGray",
+            "rgba": [
+              47,
+              79,
+              79,
+              255
+            ],
+            "normalised": [
+              0.184314,
+              0.309804,
+              0.309804,
+              1.0
+            ]
+          },
+          {
+            "shade": 4,
+            "name": "DarkRed",
+            "rgba": [
+              139,
+              0,
+              0,
+              255
+            ],
+            "normalised": [
+              0.545098,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 5,
+            "name": "DarkGreen",
+            "rgba": [
+              0,
+              100,
+              0,
+              255
+            ],
+            "normalised": [
+              0.0,
+              0.392157,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 6,
+            "name": "DarkSlateBlue",
+            "rgba": [
+              72,
+              61,
+              139,
+              255
+            ],
+            "normalised": [
+              0.282353,
+              0.239216,
+              0.545098,
+              1.0
+            ]
+          },
+          {
+            "shade": 7,
+            "name": "DarkOrchid",
+            "rgba": [
+              153,
+              50,
+              204,
+              255
+            ],
+            "normalised": [
+              0.6,
+              0.196078,
+              0.8,
+              1.0
+            ]
+          },
+          {
+            "shade": 8,
+            "name": "DarkMagenta",
+            "rgba": [
+              139,
+              0,
+              139,
+              255
+            ],
+            "normalised": [
+              0.545098,
+              0.0,
+              0.545098,
+              1.0
+            ]
+          }
+        ]
+      },
+      {
+        "gridColour": 1,
+        "shades": [
+          {
+            "shade": 0,
+            "name": "AntiqueWhite",
+            "rgba": [
+              250,
+              235,
+              215,
+              255
+            ],
+            "normalised": [
+              0.980392,
+              0.921569,
+              0.843137,
+              1.0
+            ]
+          },
+          {
+            "shade": 1,
+            "name": "LightGray",
+            "rgba": [
+              211,
+              211,
+              211,
+              255
+            ],
+            "normalised": [
+              0.827451,
+              0.827451,
+              0.827451,
+              1.0
+            ]
+          },
+          {
+            "shade": 2,
+            "name": "LightBlue",
+            "rgba": [
+              173,
+              216,
+              230,
+              255
+            ],
+            "normalised": [
+              0.678431,
+              0.847059,
+              0.901961,
+              1.0
+            ]
+          },
+          {
+            "shade": 3,
+            "name": "LightYellow",
+            "rgba": [
+              255,
+              255,
+              224,
+              255
+            ],
+            "normalised": [
+              1.0,
+              1.0,
+              0.878431,
+              1.0
+            ]
+          },
+          {
+            "shade": 4,
+            "name": "LightPink",
+            "rgba": [
+              255,
+              182,
+              193,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.713725,
+              0.756863,
+              1.0
+            ]
+          },
+          {
+            "shade": 5,
+            "name": "LightGreen",
+            "rgba": [
+              144,
+              238,
+              144,
+              255
+            ],
+            "normalised": [
+              0.564706,
+              0.933333,
+              0.564706,
+              1.0
+            ]
+          },
+          {
+            "shade": 6,
+            "name": "LightSalmon",
+            "rgba": [
+              255,
+              160,
+              122,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.627451,
+              0.478431,
+              1.0
+            ]
+          },
+          {
+            "shade": 7,
+            "name": "LightCyan",
+            "rgba": [
+              224,
+              255,
+              255,
+              255
+            ],
+            "normalised": [
+              0.878431,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 8,
+            "name": "LightSkyBlue",
+            "rgba": [
+              135,
+              206,
+              250,
+              255
+            ],
+            "normalised": [
+              0.529412,
+              0.807843,
+              0.980392,
+              1.0
+            ]
+          }
+        ]
+      },
+      {
+        "gridColour": 2,
+        "shades": [
+          {
+            "shade": 0,
+            "name": "Red",
+            "rgba": [
+              255,
+              0,
+              0,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 1,
+            "name": "Crimson",
+            "rgba": [
+              220,
+              20,
+              60,
+              255
+            ],
+            "normalised": [
+              0.862745,
+              0.078431,
+              0.235294,
+              1.0
+            ]
+          },
+          {
+            "shade": 2,
+            "name": "Magenta",
+            "rgba": [
+              255,
+              0,
+              255,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 3,
+            "name": "IndianRed",
+            "rgba": [
+              205,
+              92,
+              92,
+              255
+            ],
+            "normalised": [
+              0.803922,
+              0.360784,
+              0.360784,
+              1.0
+            ]
+          },
+          {
+            "shade": 4,
+            "name": "MediumVioletRed",
+            "rgba": [
+              199,
+              21,
+              133,
+              255
+            ],
+            "normalised": [
+              0.780392,
+              0.082353,
+              0.521569,
+              1.0
+            ]
+          },
+          {
+            "shade": 5,
+            "name": "Maroon",
+            "rgba": [
+              128,
+              0,
+              0,
+              255
+            ],
+            "normalised": [
+              0.501961,
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 6,
+            "name": "PaleVioletRed",
+            "rgba": [
+              219,
+              112,
+              147,
+              255
+            ],
+            "normalised": [
+              0.858824,
+              0.439216,
+              0.576471,
+              1.0
+            ]
+          },
+          {
+            "shade": 7,
+            "name": "Salmon",
+            "rgba": [
+              250,
+              128,
+              114,
+              255
+            ],
+            "normalised": [
+              0.980392,
+              0.501961,
+              0.447059,
+              1.0
+            ]
+          },
+          {
+            "shade": 8,
+            "name": "Tomato",
+            "rgba": [
+              255,
+              99,
+              71,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.388235,
+              0.278431,
+              1.0
+            ]
+          }
+        ]
+      },
+      {
+        "gridColour": 3,
+        "shades": [
+          {
+            "shade": 0,
+            "name": "Orange",
+            "rgba": [
+              255,
+              165,
+              0,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.647059,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 1,
+            "name": "DarkOrange",
+            "rgba": [
+              255,
+              140,
+              0,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.54902,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 2,
+            "name": "FireBrick",
+            "rgba": [
+              178,
+              34,
+              34,
+              255
+            ],
+            "normalised": [
+              0.698039,
+              0.133333,
+              0.133333,
+              1.0
+            ]
+          },
+          {
+            "shade": 3,
+            "name": "Brown",
+            "rgba": [
+              165,
+              42,
+              42,
+              255
+            ],
+            "normalised": [
+              0.647059,
+              0.164706,
+              0.164706,
+              1.0
+            ]
+          },
+          {
+            "shade": 4,
+            "name": "Chocolate",
+            "rgba": [
+              210,
+              105,
+              30,
+              255
+            ],
+            "normalised": [
+              0.823529,
+              0.411765,
+              0.117647,
+              1.0
+            ]
+          },
+          {
+            "shade": 5,
+            "name": "BurlyWood",
+            "rgba": [
+              222,
+              184,
+              135,
+              255
+            ],
+            "normalised": [
+              0.870588,
+              0.721569,
+              0.529412,
+              1.0
+            ]
+          },
+          {
+            "shade": 6,
+            "name": "OrangeRed",
+            "rgba": [
+              255,
+              69,
+              0,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.270588,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 7,
+            "name": "RosyBrown",
+            "rgba": [
+              188,
+              143,
+              143,
+              255
+            ],
+            "normalised": [
+              0.737255,
+              0.560784,
+              0.560784,
+              1.0
+            ]
+          },
+          {
+            "shade": 8,
+            "name": "SandyBrown",
+            "rgba": [
+              244,
+              164,
+              96,
+              255
+            ],
+            "normalised": [
+              0.956863,
+              0.643137,
+              0.376471,
+              1.0
+            ]
+          }
+        ]
+      },
+      {
+        "gridColour": 4,
+        "shades": [
+          {
+            "shade": 0,
+            "name": "Yellow",
+            "rgba": [
+              255,
+              255,
+              0,
+              255
+            ],
+            "normalised": [
+              1.0,
+              1.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 1,
+            "name": "YellowGreen",
+            "rgba": [
+              154,
+              205,
+              50,
+              255
+            ],
+            "normalised": [
+              0.603922,
+              0.803922,
+              0.196078,
+              1.0
+            ]
+          },
+          {
+            "shade": 2,
+            "name": "LightGoldenrodYellow",
+            "rgba": [
+              250,
+              250,
+              210,
+              255
+            ],
+            "normalised": [
+              0.980392,
+              0.980392,
+              0.823529,
+              1.0
+            ]
+          },
+          {
+            "shade": 3,
+            "name": "Goldenrod",
+            "rgba": [
+              218,
+              165,
+              32,
+              255
+            ],
+            "normalised": [
+              0.854902,
+              0.647059,
+              0.12549,
+              1.0
+            ]
+          },
+          {
+            "shade": 4,
+            "name": "GreenYellow",
+            "rgba": [
+              173,
+              255,
+              47,
+              255
+            ],
+            "normalised": [
+              0.678431,
+              1.0,
+              0.184314,
+              1.0
+            ]
+          },
+          {
+            "shade": 5,
+            "name": "LemonChiffon",
+            "rgba": [
+              255,
+              250,
+              205,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.980392,
+              0.803922,
+              1.0
+            ]
+          },
+          {
+            "shade": 6,
+            "name": "Cornsilk",
+            "rgba": [
+              255,
+              248,
+              220,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.972549,
+              0.862745,
+              1.0
+            ]
+          },
+          {
+            "shade": 7,
+            "name": "Gold",
+            "rgba": [
+              255,
+              215,
+              0,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.843137,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 8,
+            "name": "PapayaWhip",
+            "rgba": [
+              255,
+              239,
+              213,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.937255,
+              0.835294,
+              1.0
+            ]
+          }
+        ]
+      },
+      {
+        "gridColour": 5,
+        "shades": [
+          {
+            "shade": 0,
+            "name": "Green",
+            "rgba": [
+              0,
+              128,
+              0,
+              255
+            ],
+            "normalised": [
+              0.0,
+              0.501961,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 1,
+            "name": "SpringGreen",
+            "rgba": [
+              0,
+              255,
+              127,
+              255
+            ],
+            "normalised": [
+              0.0,
+              1.0,
+              0.498039,
+              1.0
+            ]
+          },
+          {
+            "shade": 2,
+            "name": "ForestGreen",
+            "rgba": [
+              34,
+              139,
+              34,
+              255
+            ],
+            "normalised": [
+              0.133333,
+              0.545098,
+              0.133333,
+              1.0
+            ]
+          },
+          {
+            "shade": 3,
+            "name": "Cyan",
+            "rgba": [
+              0,
+              255,
+              255,
+              255
+            ],
+            "normalised": [
+              0.0,
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 4,
+            "name": "LawnGreen",
+            "rgba": [
+              124,
+              252,
+              0,
+              255
+            ],
+            "normalised": [
+              0.486275,
+              0.988235,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 5,
+            "name": "Olive",
+            "rgba": [
+              128,
+              128,
+              0,
+              255
+            ],
+            "normalised": [
+              0.501961,
+              0.501961,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 6,
+            "name": "OliveDrab",
+            "rgba": [
+              107,
+              142,
+              35,
+              255
+            ],
+            "normalised": [
+              0.419608,
+              0.556863,
+              0.137255,
+              1.0
+            ]
+          },
+          {
+            "shade": 7,
+            "name": "Lime",
+            "rgba": [
+              0,
+              255,
+              0,
+              255
+            ],
+            "normalised": [
+              0.0,
+              1.0,
+              0.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 8,
+            "name": "LightSeaGreen",
+            "rgba": [
+              32,
+              178,
+              170,
+              255
+            ],
+            "normalised": [
+              0.12549,
+              0.698039,
+              0.666667,
+              1.0
+            ]
+          }
+        ]
+      },
+      {
+        "gridColour": 6,
+        "shades": [
+          {
+            "shade": 0,
+            "name": "Blue",
+            "rgba": [
+              0,
+              0,
+              255,
+              255
+            ],
+            "normalised": [
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 1,
+            "name": "BlueViolet",
+            "rgba": [
+              138,
+              43,
+              226,
+              255
+            ],
+            "normalised": [
+              0.541176,
+              0.168627,
+              0.886275,
+              1.0
+            ]
+          },
+          {
+            "shade": 2,
+            "name": "DodgerBlue",
+            "rgba": [
+              30,
+              144,
+              255,
+              255
+            ],
+            "normalised": [
+              0.117647,
+              0.564706,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "shade": 3,
+            "name": "SkyBlue",
+            "rgba": [
+              135,
+              206,
+              235,
+              255
+            ],
+            "normalised": [
+              0.529412,
+              0.807843,
+              0.921569,
+              1.0
+            ]
+          },
+          {
+            "shade": 4,
+            "name": "PowderBlue",
+            "rgba": [
+              176,
+              224,
+              230,
+              255
+            ],
+            "normalised": [
+              0.690196,
+              0.878431,
+              0.901961,
+              1.0
+            ]
+          },
+          {
+            "shade": 5,
+            "name": "Navy",
+            "rgba": [
+              0,
+              0,
+              128,
+              255
+            ],
+            "normalised": [
+              0.0,
+              0.0,
+              0.501961,
+              1.0
+            ]
+          },
+          {
+            "shade": 6,
+            "name": "Aquamarine",
+            "rgba": [
+              127,
+              255,
+              212,
+              255
+            ],
+            "normalised": [
+              0.498039,
+              1.0,
+              0.831373,
+              1.0
+            ]
+          },
+          {
+            "shade": 7,
+            "name": "RoyalBlue",
+            "rgba": [
+              65,
+              105,
+              225,
+              255
+            ],
+            "normalised": [
+              0.254902,
+              0.411765,
+              0.882353,
+              1.0
+            ]
+          },
+          {
+            "shade": 8,
+            "name": "CornflowerBlue",
+            "rgba": [
+              100,
+              149,
+              237,
+              255
+            ],
+            "normalised": [
+              0.392157,
+              0.584314,
+              0.929412,
+              1.0
+            ]
+          }
+        ]
+      },
+      {
+        "gridColour": 7,
+        "shades": [
+          {
+            "shade": 0,
+            "name": "Indigo",
+            "rgba": [
+              75,
+              0,
+              130,
+              255
+            ],
+            "normalised": [
+              0.294118,
+              0.0,
+              0.509804,
+              1.0
+            ]
+          },
+          {
+            "shade": 1,
+            "name": "HotPink",
+            "rgba": [
+              255,
+              105,
+              180,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.411765,
+              0.705882,
+              1.0
+            ]
+          },
+          {
+            "shade": 2,
+            "name": "Lavender",
+            "rgba": [
+              230,
+              230,
+              250,
+              255
+            ],
+            "normalised": [
+              0.901961,
+              0.901961,
+              0.980392,
+              1.0
+            ]
+          },
+          {
+            "shade": 3,
+            "name": "Plum",
+            "rgba": [
+              221,
+              160,
+              221,
+              255
+            ],
+            "normalised": [
+              0.866667,
+              0.627451,
+              0.866667,
+              1.0
+            ]
+          },
+          {
+            "shade": 4,
+            "name": "Orchid",
+            "rgba": [
+              218,
+              112,
+              214,
+              255
+            ],
+            "normalised": [
+              0.854902,
+              0.439216,
+              0.839216,
+              1.0
+            ]
+          },
+          {
+            "shade": 5,
+            "name": "DeepPink",
+            "rgba": [
+              255,
+              20,
+              147,
+              255
+            ],
+            "normalised": [
+              1.0,
+              0.078431,
+              0.576471,
+              1.0
+            ]
+          },
+          {
+            "shade": 6,
+            "name": "Purple",
+            "rgba": [
+              128,
+              0,
+              128,
+              255
+            ],
+            "normalised": [
+              0.501961,
+              0.0,
+              0.501961,
+              1.0
+            ]
+          },
+          {
+            "shade": 7,
+            "name": "Thistle",
+            "rgba": [
+              216,
+              191,
+              216,
+              255
+            ],
+            "normalised": [
+              0.847059,
+              0.74902,
+              0.847059,
+              1.0
+            ]
+          },
+          {
+            "shade": 8,
+            "name": "BlueViolet",
+            "rgba": [
+              138,
+              43,
+              226,
+              255
+            ],
+            "normalised": [
+              0.541176,
+              0.168627,
+              0.886275,
+              1.0
+            ]
+          }
+        ]
+      },
+      {
+        "gridColour": 8,
+        "shades": [
+          {
+            "shade": 0,
+            "name": "0.1",
+            "rgba": [
+              26,
+              26,
+              26,
+              255
+            ],
+            "normalised": [
+              0.1,
+              0.1,
+              0.1,
+              1.0
+            ]
+          },
+          {
+            "shade": 1,
+            "name": "0.2",
+            "rgba": [
+              51,
+              51,
+              51,
+              255
+            ],
+            "normalised": [
+              0.2,
+              0.2,
+              0.2,
+              1.0
+            ]
+          },
+          {
+            "shade": 2,
+            "name": "0.3",
+            "rgba": [
+              76,
+              76,
+              76,
+              255
+            ],
+            "normalised": [
+              0.3,
+              0.3,
+              0.3,
+              1.0
+            ]
+          },
+          {
+            "shade": 3,
+            "name": "0.4",
+            "rgba": [
+              102,
+              102,
+              102,
+              255
+            ],
+            "normalised": [
+              0.4,
+              0.4,
+              0.4,
+              1.0
+            ]
+          },
+          {
+            "shade": 4,
+            "name": "0.5",
+            "rgba": [
+              128,
+              128,
+              128,
+              255
+            ],
+            "normalised": [
+              0.5,
+              0.5,
+              0.5,
+              1.0
+            ]
+          },
+          {
+            "shade": 5,
+            "name": "0.6",
+            "rgba": [
+              153,
+              153,
+              153,
+              255
+            ],
+            "normalised": [
+              0.6,
+              0.6,
+              0.6,
+              1.0
+            ]
+          },
+          {
+            "shade": 6,
+            "name": "0.7",
+            "rgba": [
+              178,
+              178,
+              178,
+              255
+            ],
+            "normalised": [
+              0.7,
+              0.7,
+              0.7,
+              1.0
+            ]
+          },
+          {
+            "shade": 7,
+            "name": "0.8",
+            "rgba": [
+              204,
+              204,
+              204,
+              255
+            ],
+            "normalised": [
+              0.8,
+              0.8,
+              0.8,
+              1.0
+            ]
+          },
+          {
+            "shade": 8,
+            "name": "0.9",
+            "rgba": [
+              230,
+              230,
+              230,
+              255
+            ],
+            "normalised": [
+              0.9,
+              0.9,
+              0.9,
+              1.0
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

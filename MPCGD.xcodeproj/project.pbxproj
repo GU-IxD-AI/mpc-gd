@@ -167,6 +167,7 @@
 		85BBE5F51DF9C255007E5C9D /* MultiLineLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85BBE5F41DF9C255007E5C9D /* MultiLineLabel.swift */; };
 		85BBE5F61DF9C255007E5C9D /* MultiLineLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85BBE5F41DF9C255007E5C9D /* MultiLineLabel.swift */; };
 		85C60D0E1ECB101E007CC0CE /* Didge.m4a in Resources */ = {isa = PBXBuildFile; fileRef = F473F67D1ECA666300A64524 /* Didge.m4a */; };
+		B713E0000000000000000001 /* EngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F41D77B91BC7EDEF00956D26 /* EngineTests.swift */; };
 		C17305BD1EC47DA700729046 /* Music_1_1.m4a in Resources */ = {isa = PBXBuildFile; fileRef = C17305B81EC47DA700729046 /* Music_1_1.m4a */; };
 		C17305BE1EC47DA700729046 /* Music_1_2.m4a in Resources */ = {isa = PBXBuildFile; fileRef = C17305B91EC47DA700729046 /* Music_1_2.m4a */; };
 		C17305BF1EC47DA700729046 /* Music_1_3.m4a in Resources */ = {isa = PBXBuildFile; fileRef = C17305BA1EC47DA700729046 /* Music_1_3.m4a */; };
@@ -801,6 +802,16 @@
 		F4FF58071C68C06C006FA198 /* ImpotentController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4FF58061C68C06C006FA198 /* ImpotentController.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		4656A4B630BF1A30005A2A3B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F41D77951BC7EDEF00956D26 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F41D779C1BC7EDEF00956D26;
+			remoteInfo = Paravida;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		19C109A11DF9A3FF00AEAD5B /* MusicChannel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MusicChannel.swift; sourceTree = "<group>"; };
 		19C109A21DF9A3FF00AEAD5B /* SoundChannel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SoundChannel.swift; sourceTree = "<group>"; };
@@ -859,6 +870,7 @@
 		85B469C81DF9826C0060E30B /* LAF.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LAF.swift; sourceTree = "<group>"; };
 		85BBE5EF1DF9B278007E5C9D /* Button.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Button.swift; sourceTree = "<group>"; };
 		85BBE5F41DF9C255007E5C9D /* MultiLineLabel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MultiLineLabel.swift; sourceTree = "<group>"; };
+		B713E0000000000000000002 /* EngineTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = EngineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		C17305B81EC47DA700729046 /* Music_1_1.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; name = Music_1_1.m4a; path = "Engine/Music/track-1/Music_1_1.m4a"; sourceTree = "<group>"; };
 		C17305B91EC47DA700729046 /* Music_1_2.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; name = Music_1_2.m4a; path = "Engine/Music/track-1/Music_1_2.m4a"; sourceTree = "<group>"; };
 		C17305BA1EC47DA700729046 /* Music_1_3.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; name = Music_1_3.m4a; path = "Engine/Music/track-1/Music_1_3.m4a"; sourceTree = "<group>"; };
@@ -1095,69 +1107,69 @@
 		F47026531EB24A78006D738E /* Monkey.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Monkey.pdf; path = Engine/CharacterIcons/Animals/Monkey.pdf; sourceTree = "<group>"; };
 		F47026541EB24A78006D738E /* Octopus.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Octopus.pdf; path = Engine/CharacterIcons/Animals/Octopus.pdf; sourceTree = "<group>"; };
 		F47026551EB24A78006D738E /* Panda.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Panda.pdf; path = Engine/CharacterIcons/Animals/Panda.pdf; sourceTree = "<group>"; };
-		F470265F1EB24A81006D738E /* Ant.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Ant.pdf; path = Engine/CharacterIcons/Bugs/Ant.pdf; sourceTree = "<group>"; };
-		F47026601EB24A81006D738E /* Bee.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Bee.pdf; path = Engine/CharacterIcons/Bugs/Bee.pdf; sourceTree = "<group>"; };
-		F47026611EB24A81006D738E /* Butterfly.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Butterfly.pdf; path = Engine/CharacterIcons/Bugs/Butterfly.pdf; sourceTree = "<group>"; };
-		F47026621EB24A81006D738E /* Caterpillar.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Caterpillar.pdf; path = Engine/CharacterIcons/Bugs/Caterpillar.pdf; sourceTree = "<group>"; };
-		F47026631EB24A81006D738E /* Dragonfly.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Dragonfly.pdf; path = Engine/CharacterIcons/Bugs/Dragonfly.pdf; sourceTree = "<group>"; };
-		F47026641EB24A81006D738E /* Housefly.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Housefly.pdf; path = Engine/CharacterIcons/Bugs/Housefly.pdf; sourceTree = "<group>"; };
-		F47026651EB24A81006D738E /* Ladybird.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Ladybird.pdf; path = Engine/CharacterIcons/Bugs/Ladybird.pdf; sourceTree = "<group>"; };
-		F47026661EB24A81006D738E /* Snail.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Snail.pdf; path = Engine/CharacterIcons/Bugs/Snail.pdf; sourceTree = "<group>"; };
-		F47026671EB24A81006D738E /* Spider.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Spider.pdf; path = Engine/CharacterIcons/Bugs/Spider.pdf; sourceTree = "<group>"; };
-		F47026831EB24ABD006D738E /* Apple.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Apple.pdf; path = Engine/CharacterIcons/Fruit/Apple.pdf; sourceTree = "<group>"; };
-		F47026841EB24ABD006D738E /* Grapes.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Grapes.pdf; path = Engine/CharacterIcons/Fruit/Grapes.pdf; sourceTree = "<group>"; };
-		F47026851EB24ABD006D738E /* Lemon.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Lemon.pdf; path = Engine/CharacterIcons/Fruit/Lemon.pdf; sourceTree = "<group>"; };
-		F47026861EB24ABD006D738E /* Melon.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Melon.pdf; path = Engine/CharacterIcons/Fruit/Melon.pdf; sourceTree = "<group>"; };
-		F47026871EB24ABD006D738E /* Orange.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Orange.pdf; path = Engine/CharacterIcons/Fruit/Orange.pdf; sourceTree = "<group>"; };
-		F47026881EB24ABD006D738E /* Peach.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Peach.pdf; path = Engine/CharacterIcons/Fruit/Peach.pdf; sourceTree = "<group>"; };
-		F47026891EB24ABD006D738E /* Pear.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Pear.pdf; path = Engine/CharacterIcons/Fruit/Pear.pdf; sourceTree = "<group>"; };
-		F470268A1EB24ABD006D738E /* Pineapple.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Pineapple.pdf; path = Engine/CharacterIcons/Fruit/Pineapple.pdf; sourceTree = "<group>"; };
-		F470268B1EB24ABD006D738E /* Strawberry.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Strawberry.pdf; path = Engine/CharacterIcons/Fruit/Strawberry.pdf; sourceTree = "<group>"; };
-		F47026951EB24AD0006D738E /* Blossom.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Blossom.pdf; path = Engine/CharacterIcons/Plants/Blossom.pdf; sourceTree = "<group>"; };
-		F47026961EB24AD0006D738E /* Branch.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Branch.pdf; path = Engine/CharacterIcons/Plants/Branch.pdf; sourceTree = "<group>"; };
-		F47026971EB24AD0006D738E /* Clover.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Clover.pdf; path = Engine/CharacterIcons/Plants/Clover.pdf; sourceTree = "<group>"; };
-		F47026981EB24AD0006D738E /* Dandelion.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Dandelion.pdf; path = Engine/CharacterIcons/Plants/Dandelion.pdf; sourceTree = "<group>"; };
-		F47026991EB24AD0006D738E /* Leaf.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Leaf.pdf; path = Engine/CharacterIcons/Plants/Leaf.pdf; sourceTree = "<group>"; };
-		F470269A1EB24AD0006D738E /* Maple leaf.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Maple leaf.pdf"; path = "Engine/CharacterIcons/Plants/Maple leaf.pdf"; sourceTree = "<group>"; };
-		F470269B1EB24AD0006D738E /* Mushroom.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Mushroom.pdf; path = Engine/CharacterIcons/Plants/Mushroom.pdf; sourceTree = "<group>"; };
-		F470269C1EB24AD0006D738E /* Pine cone.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Pine cone.pdf"; path = "Engine/CharacterIcons/Plants/Pine cone.pdf"; sourceTree = "<group>"; };
-		F470269D1EB24AD0006D738E /* Sunflower.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Sunflower.pdf; path = Engine/CharacterIcons/Plants/Sunflower.pdf; sourceTree = "<group>"; };
-		F47026A71EB24ADB006D738E /* Alien.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Alien.pdf; path = Engine/CharacterIcons/Space/Alien.pdf; sourceTree = "<group>"; };
-		F47026A81EB24ADB006D738E /* Earth.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Earth.pdf; path = Engine/CharacterIcons/Space/Earth.pdf; sourceTree = "<group>"; };
-		F47026A91EB24ADB006D738E /* Moon.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Moon.pdf; path = Engine/CharacterIcons/Space/Moon.pdf; sourceTree = "<group>"; };
-		F47026AA1EB24ADB006D738E /* Planet.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Planet.pdf; path = Engine/CharacterIcons/Space/Planet.pdf; sourceTree = "<group>"; };
-		F47026AB1EB24ADB006D738E /* Rocket.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Rocket.pdf; path = Engine/CharacterIcons/Space/Rocket.pdf; sourceTree = "<group>"; };
-		F47026AC1EB24ADB006D738E /* Satellite.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Satellite.pdf; path = Engine/CharacterIcons/Space/Satellite.pdf; sourceTree = "<group>"; };
-		F47026AD1EB24ADB006D738E /* Star.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Star.pdf; path = Engine/CharacterIcons/Space/Star.pdf; sourceTree = "<group>"; };
-		F47026AE1EB24ADB006D738E /* Sun.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Sun.pdf; path = Engine/CharacterIcons/Space/Sun.pdf; sourceTree = "<group>"; };
-		F47026AF1EB24ADB006D738E /* UFO.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = UFO.pdf; path = Engine/CharacterIcons/Space/UFO.pdf; sourceTree = "<group>"; };
-		F47026B91EB24AF1006D738E /* Baseball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Baseball.pdf; path = Engine/CharacterIcons/Sport/Baseball.pdf; sourceTree = "<group>"; };
-		F47026BA1EB24AF1006D738E /* Basketball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Basketball.pdf; path = Engine/CharacterIcons/Sport/Basketball.pdf; sourceTree = "<group>"; };
-		F47026BB1EB24AF1006D738E /* Beachball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Beachball.pdf; path = Engine/CharacterIcons/Sport/Beachball.pdf; sourceTree = "<group>"; };
-		F47026BC1EB24AF1006D738E /* Football.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Football.pdf; path = Engine/CharacterIcons/Sport/Football.pdf; sourceTree = "<group>"; };
-		F47026BD1EB24AF1006D738E /* Rugby ball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Rugby ball.pdf"; path = "Engine/CharacterIcons/Sport/Rugby ball.pdf"; sourceTree = "<group>"; };
-		F47026BE1EB24AF1006D738E /* Shuttlecock.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Shuttlecock.pdf; path = Engine/CharacterIcons/Sport/Shuttlecock.pdf; sourceTree = "<group>"; };
-		F47026BF1EB24AF1006D738E /* Soccer ball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Soccer ball.pdf"; path = "Engine/CharacterIcons/Sport/Soccer ball.pdf"; sourceTree = "<group>"; };
-		F47026C01EB24AF1006D738E /* Tennis ball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Tennis ball.pdf"; path = "Engine/CharacterIcons/Sport/Tennis ball.pdf"; sourceTree = "<group>"; };
-		F47026C11EB24AF1006D738E /* Volleyball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Volleyball.pdf; path = Engine/CharacterIcons/Sport/Volleyball.pdf; sourceTree = "<group>"; };
-		F47026CB1EB24B08006D738E /* Aeroplane.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Aeroplane.pdf; path = Engine/CharacterIcons/Vehicles/Aeroplane.pdf; sourceTree = "<group>"; };
-		F47026CC1EB24B08006D738E /* Air rescue.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Air rescue.pdf"; path = "Engine/CharacterIcons/Vehicles/Air rescue.pdf"; sourceTree = "<group>"; };
-		F47026CD1EB24B08006D738E /* Balloon.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Balloon.pdf; path = Engine/CharacterIcons/Vehicles/Balloon.pdf; sourceTree = "<group>"; };
-		F47026CE1EB24B08006D738E /* Drone.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Drone.pdf; path = Engine/CharacterIcons/Vehicles/Drone.pdf; sourceTree = "<group>"; };
-		F47026CF1EB24B08006D738E /* Hang glider.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Hang glider.pdf"; path = "Engine/CharacterIcons/Vehicles/Hang glider.pdf"; sourceTree = "<group>"; };
-		F47026D01EB24B08006D738E /* Helicopter.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Helicopter.pdf; path = Engine/CharacterIcons/Vehicles/Helicopter.pdf; sourceTree = "<group>"; };
-		F47026D11EB24B08006D738E /* Jet.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Jet.pdf; path = Engine/CharacterIcons/Vehicles/Jet.pdf; sourceTree = "<group>"; };
-		F47026D21EB24B08006D738E /* Paper plane.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Paper plane.pdf"; path = "Engine/CharacterIcons/Vehicles/Paper plane.pdf"; sourceTree = "<group>"; };
-		F47026D31EB24B08006D738E /* Zeppelin.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Zeppelin.pdf; path = Engine/CharacterIcons/Vehicles/Zeppelin.pdf; sourceTree = "<group>"; };
-		F47026DD1EB24B1B006D738E /* Cloud.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Cloud.pdf; path = Engine/CharacterIcons/Weather/Cloud.pdf; sourceTree = "<group>"; };
-		F47026DE1EB24B1B006D738E /* Fireball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Fireball.pdf; path = Engine/CharacterIcons/Weather/Fireball.pdf; sourceTree = "<group>"; };
-		F47026DF1EB24B1B006D738E /* Lightning.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Lightning.pdf; path = Engine/CharacterIcons/Weather/Lightning.pdf; sourceTree = "<group>"; };
-		F47026E01EB24B1B006D738E /* Raincloud.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Raincloud.pdf; path = Engine/CharacterIcons/Weather/Raincloud.pdf; sourceTree = "<group>"; };
-		F47026E11EB24B1B006D738E /* Raindrop.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Raindrop.pdf; path = Engine/CharacterIcons/Weather/Raindrop.pdf; sourceTree = "<group>"; };
-		F47026E21EB24B1B006D738E /* Snowflake.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Snowflake.pdf; path = Engine/CharacterIcons/Weather/Snowflake.pdf; sourceTree = "<group>"; };
-		F47026E31EB24B1B006D738E /* Tornado.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Tornado.pdf; path = Engine/CharacterIcons/Weather/Tornado.pdf; sourceTree = "<group>"; };
-		F47026E41EB24B1B006D738E /* Umbrella.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Umbrella.pdf; path = Engine/CharacterIcons/Weather/Umbrella.pdf; sourceTree = "<group>"; };
-		F47026E51EB24B1B006D738E /* Wind.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Wind.pdf; path = Engine/CharacterIcons/Weather/Wind.pdf; sourceTree = "<group>"; };
+		F470265F1EB24A81006D738E /* Ant.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Ant.pdf; path = Engine/CharacterIcons/bugs/ant.pdf; sourceTree = "<group>"; };
+		F47026601EB24A81006D738E /* Bee.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Bee.pdf; path = Engine/CharacterIcons/bugs/bee.pdf; sourceTree = "<group>"; };
+		F47026611EB24A81006D738E /* Butterfly.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Butterfly.pdf; path = Engine/CharacterIcons/bugs/butterfly.pdf; sourceTree = "<group>"; };
+		F47026621EB24A81006D738E /* Caterpillar.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Caterpillar.pdf; path = Engine/CharacterIcons/bugs/caterpillar.pdf; sourceTree = "<group>"; };
+		F47026631EB24A81006D738E /* Dragonfly.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Dragonfly.pdf; path = Engine/CharacterIcons/bugs/dragonfly.pdf; sourceTree = "<group>"; };
+		F47026641EB24A81006D738E /* Housefly.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Housefly.pdf; path = Engine/CharacterIcons/bugs/housefly.pdf; sourceTree = "<group>"; };
+		F47026651EB24A81006D738E /* Ladybird.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Ladybird.pdf; path = Engine/CharacterIcons/bugs/ladybird.pdf; sourceTree = "<group>"; };
+		F47026661EB24A81006D738E /* Snail.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Snail.pdf; path = Engine/CharacterIcons/bugs/snail.pdf; sourceTree = "<group>"; };
+		F47026671EB24A81006D738E /* Spider.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Spider.pdf; path = Engine/CharacterIcons/bugs/spider.pdf; sourceTree = "<group>"; };
+		F47026831EB24ABD006D738E /* Apple.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Apple.pdf; path = Engine/CharacterIcons/fruit/Apple.pdf; sourceTree = "<group>"; };
+		F47026841EB24ABD006D738E /* Grapes.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Grapes.pdf; path = Engine/CharacterIcons/fruit/grapes.pdf; sourceTree = "<group>"; };
+		F47026851EB24ABD006D738E /* Lemon.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Lemon.pdf; path = Engine/CharacterIcons/fruit/lemon.pdf; sourceTree = "<group>"; };
+		F47026861EB24ABD006D738E /* Melon.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Melon.pdf; path = Engine/CharacterIcons/fruit/melon.pdf; sourceTree = "<group>"; };
+		F47026871EB24ABD006D738E /* Orange.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Orange.pdf; path = Engine/CharacterIcons/fruit/orange.pdf; sourceTree = "<group>"; };
+		F47026881EB24ABD006D738E /* Peach.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Peach.pdf; path = Engine/CharacterIcons/fruit/peach.pdf; sourceTree = "<group>"; };
+		F47026891EB24ABD006D738E /* Pear.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Pear.pdf; path = Engine/CharacterIcons/fruit/pear.pdf; sourceTree = "<group>"; };
+		F470268A1EB24ABD006D738E /* Pineapple.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Pineapple.pdf; path = Engine/CharacterIcons/fruit/pineapple.pdf; sourceTree = "<group>"; };
+		F470268B1EB24ABD006D738E /* Strawberry.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Strawberry.pdf; path = Engine/CharacterIcons/fruit/strawberry.pdf; sourceTree = "<group>"; };
+		F47026951EB24AD0006D738E /* Blossom.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Blossom.pdf; path = Engine/CharacterIcons/plants/blossom.pdf; sourceTree = "<group>"; };
+		F47026961EB24AD0006D738E /* Branch.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Branch.pdf; path = Engine/CharacterIcons/plants/branch.pdf; sourceTree = "<group>"; };
+		F47026971EB24AD0006D738E /* Clover.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Clover.pdf; path = Engine/CharacterIcons/plants/clover.pdf; sourceTree = "<group>"; };
+		F47026981EB24AD0006D738E /* Dandelion.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Dandelion.pdf; path = Engine/CharacterIcons/plants/dandelion.pdf; sourceTree = "<group>"; };
+		F47026991EB24AD0006D738E /* Leaf.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Leaf.pdf; path = Engine/CharacterIcons/plants/leaf.pdf; sourceTree = "<group>"; };
+		F470269A1EB24AD0006D738E /* Maple leaf.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Maple leaf.pdf"; path = "Engine/CharacterIcons/plants/maple leaf.pdf"; sourceTree = "<group>"; };
+		F470269B1EB24AD0006D738E /* Mushroom.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Mushroom.pdf; path = Engine/CharacterIcons/plants/mushroom.pdf; sourceTree = "<group>"; };
+		F470269C1EB24AD0006D738E /* Pine cone.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Pine cone.pdf"; path = "Engine/CharacterIcons/plants/pine cone.pdf"; sourceTree = "<group>"; };
+		F470269D1EB24AD0006D738E /* Sunflower.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Sunflower.pdf; path = Engine/CharacterIcons/plants/sunflower.pdf; sourceTree = "<group>"; };
+		F47026A71EB24ADB006D738E /* Alien.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Alien.pdf; path = Engine/CharacterIcons/space/alien.pdf; sourceTree = "<group>"; };
+		F47026A81EB24ADB006D738E /* Earth.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Earth.pdf; path = Engine/CharacterIcons/space/earth.pdf; sourceTree = "<group>"; };
+		F47026A91EB24ADB006D738E /* Moon.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Moon.pdf; path = Engine/CharacterIcons/space/moon.pdf; sourceTree = "<group>"; };
+		F47026AA1EB24ADB006D738E /* Planet.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Planet.pdf; path = Engine/CharacterIcons/space/planet.pdf; sourceTree = "<group>"; };
+		F47026AB1EB24ADB006D738E /* Rocket.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Rocket.pdf; path = Engine/CharacterIcons/space/rocket.pdf; sourceTree = "<group>"; };
+		F47026AC1EB24ADB006D738E /* Satellite.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Satellite.pdf; path = Engine/CharacterIcons/space/satellite.pdf; sourceTree = "<group>"; };
+		F47026AD1EB24ADB006D738E /* Star.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Star.pdf; path = Engine/CharacterIcons/space/star.pdf; sourceTree = "<group>"; };
+		F47026AE1EB24ADB006D738E /* Sun.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Sun.pdf; path = Engine/CharacterIcons/space/sun.pdf; sourceTree = "<group>"; };
+		F47026AF1EB24ADB006D738E /* UFO.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = UFO.pdf; path = Engine/CharacterIcons/space/UFO.pdf; sourceTree = "<group>"; };
+		F47026B91EB24AF1006D738E /* Baseball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Baseball.pdf; path = Engine/CharacterIcons/sport/baseball.pdf; sourceTree = "<group>"; };
+		F47026BA1EB24AF1006D738E /* Basketball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Basketball.pdf; path = Engine/CharacterIcons/sport/basketball.pdf; sourceTree = "<group>"; };
+		F47026BB1EB24AF1006D738E /* Beachball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Beachball.pdf; path = Engine/CharacterIcons/sport/beachball.pdf; sourceTree = "<group>"; };
+		F47026BC1EB24AF1006D738E /* Football.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Football.pdf; path = Engine/CharacterIcons/sport/football.pdf; sourceTree = "<group>"; };
+		F47026BD1EB24AF1006D738E /* Rugby ball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Rugby ball.pdf"; path = "Engine/CharacterIcons/sport/Rugby ball.pdf"; sourceTree = "<group>"; };
+		F47026BE1EB24AF1006D738E /* Shuttlecock.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Shuttlecock.pdf; path = Engine/CharacterIcons/sport/shuttlecock.pdf; sourceTree = "<group>"; };
+		F47026BF1EB24AF1006D738E /* Soccer ball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Soccer ball.pdf"; path = "Engine/CharacterIcons/sport/Soccer ball.pdf"; sourceTree = "<group>"; };
+		F47026C01EB24AF1006D738E /* Tennis ball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Tennis ball.pdf"; path = "Engine/CharacterIcons/sport/Tennis ball.pdf"; sourceTree = "<group>"; };
+		F47026C11EB24AF1006D738E /* Volleyball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Volleyball.pdf; path = Engine/CharacterIcons/sport/volleyball.pdf; sourceTree = "<group>"; };
+		F47026CB1EB24B08006D738E /* Aeroplane.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Aeroplane.pdf; path = Engine/CharacterIcons/vehicles/Aeroplane.pdf; sourceTree = "<group>"; };
+		F47026CC1EB24B08006D738E /* Air rescue.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Air rescue.pdf"; path = "Engine/CharacterIcons/vehicles/Air rescue.pdf"; sourceTree = "<group>"; };
+		F47026CD1EB24B08006D738E /* Balloon.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Balloon.pdf; path = Engine/CharacterIcons/vehicles/balloon.pdf; sourceTree = "<group>"; };
+		F47026CE1EB24B08006D738E /* Drone.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Drone.pdf; path = Engine/CharacterIcons/vehicles/Drone.pdf; sourceTree = "<group>"; };
+		F47026CF1EB24B08006D738E /* Hang glider.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Hang glider.pdf"; path = "Engine/CharacterIcons/vehicles/Hang glider.pdf"; sourceTree = "<group>"; };
+		F47026D01EB24B08006D738E /* Helicopter.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Helicopter.pdf; path = Engine/CharacterIcons/vehicles/Helicopter.pdf; sourceTree = "<group>"; };
+		F47026D11EB24B08006D738E /* Jet.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Jet.pdf; path = Engine/CharacterIcons/vehicles/jet.pdf; sourceTree = "<group>"; };
+		F47026D21EB24B08006D738E /* Paper plane.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = "Paper plane.pdf"; path = "Engine/CharacterIcons/vehicles/Paper plane.pdf"; sourceTree = "<group>"; };
+		F47026D31EB24B08006D738E /* Zeppelin.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Zeppelin.pdf; path = Engine/CharacterIcons/vehicles/zeppelin.pdf; sourceTree = "<group>"; };
+		F47026DD1EB24B1B006D738E /* Cloud.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Cloud.pdf; path = Engine/CharacterIcons/weather/cloud.pdf; sourceTree = "<group>"; };
+		F47026DE1EB24B1B006D738E /* Fireball.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Fireball.pdf; path = Engine/CharacterIcons/weather/Fireball.pdf; sourceTree = "<group>"; };
+		F47026DF1EB24B1B006D738E /* Lightning.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Lightning.pdf; path = Engine/CharacterIcons/weather/lightning.pdf; sourceTree = "<group>"; };
+		F47026E01EB24B1B006D738E /* Raincloud.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Raincloud.pdf; path = Engine/CharacterIcons/weather/Raincloud.pdf; sourceTree = "<group>"; };
+		F47026E11EB24B1B006D738E /* Raindrop.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Raindrop.pdf; path = Engine/CharacterIcons/weather/Raindrop.pdf; sourceTree = "<group>"; };
+		F47026E21EB24B1B006D738E /* Snowflake.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Snowflake.pdf; path = Engine/CharacterIcons/weather/snowflake.pdf; sourceTree = "<group>"; };
+		F47026E31EB24B1B006D738E /* Tornado.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Tornado.pdf; path = Engine/CharacterIcons/weather/tornado.pdf; sourceTree = "<group>"; };
+		F47026E41EB24B1B006D738E /* Umbrella.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Umbrella.pdf; path = Engine/CharacterIcons/weather/umbrella.pdf; sourceTree = "<group>"; };
+		F47026E51EB24B1B006D738E /* Wind.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Wind.pdf; path = Engine/CharacterIcons/weather/wind.pdf; sourceTree = "<group>"; };
 		F47026EF1EB24BFC006D738E /* Bunny.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Bunny.pdf; path = Engine/CharacterIcons/Farmyard/Bunny.pdf; sourceTree = "<group>"; };
 		F47026F01EB24BFC006D738E /* Cat.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Cat.pdf; path = Engine/CharacterIcons/Farmyard/Cat.pdf; sourceTree = "<group>"; };
 		F47026F11EB24BFC006D738E /* Chick.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; name = Chick.pdf; path = Engine/CharacterIcons/Farmyard/Chick.pdf; sourceTree = "<group>"; };
@@ -1629,6 +1641,7 @@
 		F41D779E1BC7EDEF00956D26 /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				B713E0000000000000000002 /* EngineTests.xctest */,
 				F41D779D1BC7EDEF00956D26 /* MPCGD.app */,
 				312D79F61C9080B800560133 /* MPCGD.app */,
 			);
@@ -2826,6 +2839,22 @@
 			productReference = 312D79F61C9080B800560133 /* MPCGD.app */;
 			productType = "com.apple.product-type.application";
 		};
+		B713E0000000000000000003 /* EngineTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B713E0000000000000000004 /* Build configuration list for PBXNativeTarget "EngineTests" */;
+			buildPhases = (
+				B713E0000000000000000005 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B713E0000000000000000006 /* PBXTargetDependency */,
+			);
+			name = EngineTests;
+			productName = EngineTests;
+			productReference = B713E0000000000000000002 /* EngineTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		F41D779C1BC7EDEF00956D26 /* Paravida */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = F41D77C91BC7EDEF00956D26 /* Build configuration list for PBXNativeTarget "Paravida" */;
@@ -2851,7 +2880,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastSwiftUpdateCheck = 0720;
-				LastUpgradeCheck = 2620;
+				LastUpgradeCheck = 2710;
 				ORGANIZATIONNAME = "Simon Colton";
 				TargetAttributes = {
 					312D79F51C9080B800560133 = {
@@ -2861,7 +2890,6 @@
 					F41D779C1BC7EDEF00956D26 = {
 						CreatedOnToolsVersion = 7.0;
 						LastSwiftMigration = 0900;
-						ProvisioningStyle = Automatic;
 						SystemCapabilities = {
 							com.apple.Push = {
 								enabled = 0;
@@ -2884,6 +2912,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
+				B713E0000000000000000003 /* EngineTests */,
 				F41D779C1BC7EDEF00956D26 /* Paravida */,
 				312D79F51C9080B800560133 /* MPCGDOSX */,
 			);
@@ -3552,6 +3581,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B713E0000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B713E0000000000000000001 /* EngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		F41D77991BC7EDEF00956D26 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -3716,6 +3753,14 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		B713E0000000000000000006 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F41D779C1BC7EDEF00956D26 /* Paravida */;
+			targetProxy = 4656A4B630BF1A30005A2A3B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin PBXVariantGroup section */
 		312D7A001C9080B800560133 /* MainMenu.xib */ = {
 			isa = PBXVariantGroup;
@@ -3755,11 +3800,12 @@
 				"DEVELOPMENT_TEAM[sdk=macosx*]" = W2LG27ZR35;
 				INFOPLIST_FILE = EngineOSX/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
 				PRODUCT_BUNDLE_IDENTIFIER = com.metamakers.MPCGDOSX;
 				PRODUCT_NAME = MPCGD;
 				SDKROOT = macosx;
@@ -3780,16 +3826,41 @@
 				"DEVELOPMENT_TEAM[sdk=macosx*]" = W2LG27ZR35;
 				INFOPLIST_FILE = EngineOSX/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MACOSX_DEPLOYMENT_TARGET = "$(RECOMMENDED_MACOSX_DEPLOYMENT_TARGET)";
 				PRODUCT_BUNDLE_IDENTIFIER = com.metamakers.MPCGDOSX;
 				PRODUCT_NAME = MPCGD;
 				SDKROOT = macosx;
 				SWIFT_INSTALL_OBJC_HEADER = NO;
 				SWIFT_OBJC_BRIDGING_HEADER = "";
+			};
+			name = Release;
+		};
+		B713E0000000000000000007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gu.metamakers.Paravida.EngineTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MPCGD.app/MPCGD";
+			};
+			name = Debug;
+		};
+		B713E0000000000000000008 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gu.metamakers.Paravida.EngineTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MPCGD.app/MPCGD";
 			};
 			name = Release;
 		};
@@ -3914,23 +3985,24 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = W2LG27ZR35;
+				DEVELOPMENT_TEAM = 5KQ3D3FG5H;
 				ENABLE_DEBUG_DYLIB = NO;
 				INFOPLIST_FILE = Engine/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Paravida;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1.6;
-				PRODUCT_BUNDLE_IDENTIFIER = org.metamakers.Paravida;
+				MARKETING_VERSION = 1.1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gu.metamakers.Paravida;
 				PRODUCT_NAME = MPCGD;
 				PROVISIONING_PROFILE = "";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				"SWIFT_OBJC_BRIDGING_HEADER[arch=*]" = "MPCGD-Bridging-Header.h";
 				SWIFT_SWIFT3_OBJC_INFERENCE = Default;
 				SWIFT_VERSION = 4.0;
@@ -3941,23 +4013,24 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_IDENTITY = "iPhone Developer";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = W2LG27ZR35;
+				DEVELOPMENT_TEAM = 5KQ3D3FG5H;
 				ENABLE_DEBUG_DYLIB = NO;
 				INFOPLIST_FILE = Engine/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Paravida;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.games";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1.6;
-				PRODUCT_BUNDLE_IDENTIFIER = org.metamakers.Paravida;
+				MARKETING_VERSION = 1.1.8;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gu.metamakers.Paravida;
 				PRODUCT_NAME = MPCGD;
 				PROVISIONING_PROFILE = "";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_COMPILATION_MODE = wholemodule;
 				"SWIFT_OBJC_BRIDGING_HEADER[arch=*]" = "MPCGD-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
@@ -3977,6 +4050,15 @@
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
+		};
+		B713E0000000000000000004 /* Build configuration list for PBXNativeTarget "EngineTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B713E0000000000000000007 /* Debug */,
+				B713E0000000000000000008 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
 		};
 		F41D77981BC7EDEF00956D26 /* Build configuration list for PBXProject "MPCGD" */ = {
 			isa = XCConfigurationList;

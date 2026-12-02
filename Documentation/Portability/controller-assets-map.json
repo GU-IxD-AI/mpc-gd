@@ -1,0 +1,983 @@
+{
+  "format": "mpcgd-controller-asset-map",
+  "formatVersion": 2,
+  "source": [
+    "Engine/CharacterIcons/characters.csv",
+    "Engine/CharacterIcons/**/*.pdf",
+    "Engine/Design/mask/ControllerPolygons.json",
+    "Documentation/Portability/controller-shape-pseudocode.md"
+  ],
+  "selectionSemantics": {
+    "controllerPack": "Enum, not bitmask: 0=none, 1=procedural grid, 2=character image.",
+    "controllerCollection": "Pack 1: procedural shape-family index. Pack 2: character collection index.",
+    "controllerChoice": "Pack 1: family-specific orientation/variant. Pack 2: character index within collection.",
+    "bitmasks": "Controller selection has no bitmask-to-file mapping. The separate size/spawn/score-zone/SFX masks do not select controller assets."
+  },
+  "characterCollections": [
+    {
+      "index": 0,
+      "name": "Animals",
+      "characters": [
+        {
+          "collectionIndex": 0,
+          "collectionName": "Animals",
+          "characterIndex": 0,
+          "characterName": "Bird",
+          "resourceLookupName": "Bird",
+          "assetFolder": "Animals",
+          "assetFilename": "Bird.pdf",
+          "polygonOutlineKey": "bird"
+        },
+        {
+          "collectionIndex": 0,
+          "collectionName": "Animals",
+          "characterIndex": 1,
+          "characterName": "Boar",
+          "resourceLookupName": "Boar",
+          "assetFolder": "Animals",
+          "assetFilename": "Boar.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 0,
+          "collectionName": "Animals",
+          "characterIndex": 2,
+          "characterName": "Elephant",
+          "resourceLookupName": "Elephant",
+          "assetFolder": "Animals",
+          "assetFilename": "Elephant.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 0,
+          "collectionName": "Animals",
+          "characterIndex": 3,
+          "characterName": "Fish",
+          "resourceLookupName": "Fish",
+          "assetFolder": "Animals",
+          "assetFilename": "Fish.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 0,
+          "collectionName": "Animals",
+          "characterIndex": 4,
+          "characterName": "Frog",
+          "resourceLookupName": "Frog",
+          "assetFolder": "Animals",
+          "assetFilename": "Frog.pdf",
+          "polygonOutlineKey": "frog"
+        },
+        {
+          "collectionIndex": 0,
+          "collectionName": "Animals",
+          "characterIndex": 5,
+          "characterName": "Koala",
+          "resourceLookupName": "Koala",
+          "assetFolder": "Animals",
+          "assetFilename": "Koala.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 0,
+          "collectionName": "Animals",
+          "characterIndex": 6,
+          "characterName": "Monkey",
+          "resourceLookupName": "Monkey",
+          "assetFolder": "Animals",
+          "assetFilename": "Monkey.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 0,
+          "collectionName": "Animals",
+          "characterIndex": 7,
+          "characterName": "Octopus",
+          "resourceLookupName": "Octopus",
+          "assetFolder": "Animals",
+          "assetFilename": "Octopus.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 0,
+          "collectionName": "Animals",
+          "characterIndex": 8,
+          "characterName": "Panda",
+          "resourceLookupName": "Panda",
+          "assetFolder": "Animals",
+          "assetFilename": "Panda.pdf",
+          "polygonOutlineKey": null
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "name": "Bugs",
+      "characters": [
+        {
+          "collectionIndex": 1,
+          "collectionName": "Bugs",
+          "characterIndex": 0,
+          "characterName": "Ant",
+          "resourceLookupName": "Ant",
+          "assetFolder": "bugs",
+          "assetFilename": "ant.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 1,
+          "collectionName": "Bugs",
+          "characterIndex": 1,
+          "characterName": "Bee",
+          "resourceLookupName": "Bee",
+          "assetFolder": "bugs",
+          "assetFilename": "bee.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 1,
+          "collectionName": "Bugs",
+          "characterIndex": 2,
+          "characterName": "Butterfly",
+          "resourceLookupName": "Butterfly",
+          "assetFolder": "bugs",
+          "assetFilename": "butterfly.pdf",
+          "polygonOutlineKey": "butterfly"
+        },
+        {
+          "collectionIndex": 1,
+          "collectionName": "Bugs",
+          "characterIndex": 3,
+          "characterName": "Caterpillar",
+          "resourceLookupName": "Caterpillar",
+          "assetFolder": "bugs",
+          "assetFilename": "caterpillar.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 1,
+          "collectionName": "Bugs",
+          "characterIndex": 4,
+          "characterName": "Dragonfly",
+          "resourceLookupName": "Dragonfly",
+          "assetFolder": "bugs",
+          "assetFilename": "dragonfly.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 1,
+          "collectionName": "Bugs",
+          "characterIndex": 5,
+          "characterName": "Housefly",
+          "resourceLookupName": "Housefly",
+          "assetFolder": "bugs",
+          "assetFilename": "housefly.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 1,
+          "collectionName": "Bugs",
+          "characterIndex": 6,
+          "characterName": "Ladybird",
+          "resourceLookupName": "Ladybird",
+          "assetFolder": "bugs",
+          "assetFilename": "ladybird.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 1,
+          "collectionName": "Bugs",
+          "characterIndex": 7,
+          "characterName": "Snail",
+          "resourceLookupName": "Snail",
+          "assetFolder": "bugs",
+          "assetFilename": "snail.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 1,
+          "collectionName": "Bugs",
+          "characterIndex": 8,
+          "characterName": "Spider",
+          "resourceLookupName": "Spider",
+          "assetFolder": "bugs",
+          "assetFilename": "spider.pdf",
+          "polygonOutlineKey": "spider"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Farmyard",
+      "characters": [
+        {
+          "collectionIndex": 2,
+          "collectionName": "Farmyard",
+          "characterIndex": 0,
+          "characterName": "Bunny",
+          "resourceLookupName": "Bunny",
+          "assetFolder": "Farmyard",
+          "assetFilename": "Bunny.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 2,
+          "collectionName": "Farmyard",
+          "characterIndex": 1,
+          "characterName": "Cat",
+          "resourceLookupName": "Cat",
+          "assetFolder": "Farmyard",
+          "assetFilename": "Cat.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 2,
+          "collectionName": "Farmyard",
+          "characterIndex": 2,
+          "characterName": "Chick",
+          "resourceLookupName": "Chick",
+          "assetFolder": "Farmyard",
+          "assetFilename": "Chick.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 2,
+          "collectionName": "Farmyard",
+          "characterIndex": 3,
+          "characterName": "Chicken",
+          "resourceLookupName": "Chicken",
+          "assetFolder": "Farmyard",
+          "assetFilename": "Chicken.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 2,
+          "collectionName": "Farmyard",
+          "characterIndex": 4,
+          "characterName": "Cow",
+          "resourceLookupName": "Cow",
+          "assetFolder": "Farmyard",
+          "assetFilename": "Cow.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 2,
+          "collectionName": "Farmyard",
+          "characterIndex": 5,
+          "characterName": "Dog",
+          "resourceLookupName": "Dog",
+          "assetFolder": "Farmyard",
+          "assetFilename": "Dog.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 2,
+          "collectionName": "Farmyard",
+          "characterIndex": 6,
+          "characterName": "Hamster",
+          "resourceLookupName": "Hamster",
+          "assetFolder": "Farmyard",
+          "assetFilename": "Hamster.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 2,
+          "collectionName": "Farmyard",
+          "characterIndex": 7,
+          "characterName": "Horse",
+          "resourceLookupName": "Horse",
+          "assetFolder": "Farmyard",
+          "assetFilename": "Horse.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 2,
+          "collectionName": "Farmyard",
+          "characterIndex": 8,
+          "characterName": "Pig",
+          "resourceLookupName": "Pig",
+          "assetFolder": "Farmyard",
+          "assetFilename": "Pig.pdf",
+          "polygonOutlineKey": null
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Fruit",
+      "characters": [
+        {
+          "collectionIndex": 3,
+          "collectionName": "Fruit",
+          "characterIndex": 0,
+          "characterName": "Apple",
+          "resourceLookupName": "Apple",
+          "assetFolder": "fruit",
+          "assetFilename": "Apple.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 3,
+          "collectionName": "Fruit",
+          "characterIndex": 1,
+          "characterName": "Grapes",
+          "resourceLookupName": "Grapes",
+          "assetFolder": "fruit",
+          "assetFilename": "grapes.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 3,
+          "collectionName": "Fruit",
+          "characterIndex": 2,
+          "characterName": "Lemon",
+          "resourceLookupName": "Lemon",
+          "assetFolder": "fruit",
+          "assetFilename": "lemon.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 3,
+          "collectionName": "Fruit",
+          "characterIndex": 3,
+          "characterName": "Melon",
+          "resourceLookupName": "Melon",
+          "assetFolder": "fruit",
+          "assetFilename": "melon.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 3,
+          "collectionName": "Fruit",
+          "characterIndex": 4,
+          "characterName": "Orange",
+          "resourceLookupName": "Orange",
+          "assetFolder": "fruit",
+          "assetFilename": "orange.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 3,
+          "collectionName": "Fruit",
+          "characterIndex": 5,
+          "characterName": "Peach",
+          "resourceLookupName": "Peach",
+          "assetFolder": "fruit",
+          "assetFilename": "peach.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 3,
+          "collectionName": "Fruit",
+          "characterIndex": 6,
+          "characterName": "Pear",
+          "resourceLookupName": "Pear",
+          "assetFolder": "fruit",
+          "assetFilename": "pear.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 3,
+          "collectionName": "Fruit",
+          "characterIndex": 7,
+          "characterName": "Pineapple",
+          "resourceLookupName": "Pineapple",
+          "assetFolder": "fruit",
+          "assetFilename": "pineapple.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 3,
+          "collectionName": "Fruit",
+          "characterIndex": 8,
+          "characterName": "Strawberry",
+          "resourceLookupName": "Strawberry",
+          "assetFolder": "fruit",
+          "assetFilename": "strawberry.pdf",
+          "polygonOutlineKey": null
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Plants",
+      "characters": [
+        {
+          "collectionIndex": 4,
+          "collectionName": "Plants",
+          "characterIndex": 0,
+          "characterName": "Blossom",
+          "resourceLookupName": "Blossom",
+          "assetFolder": "plants",
+          "assetFilename": "blossom.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 4,
+          "collectionName": "Plants",
+          "characterIndex": 1,
+          "characterName": "Branch",
+          "resourceLookupName": "Branch",
+          "assetFolder": "plants",
+          "assetFilename": "branch.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 4,
+          "collectionName": "Plants",
+          "characterIndex": 2,
+          "characterName": "Clover",
+          "resourceLookupName": "Clover",
+          "assetFolder": "plants",
+          "assetFilename": "clover.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 4,
+          "collectionName": "Plants",
+          "characterIndex": 3,
+          "characterName": "Dandelion",
+          "resourceLookupName": "Dandelion",
+          "assetFolder": "plants",
+          "assetFilename": "dandelion.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 4,
+          "collectionName": "Plants",
+          "characterIndex": 4,
+          "characterName": "Leaf",
+          "resourceLookupName": "Leaf",
+          "assetFolder": "plants",
+          "assetFilename": "leaf.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 4,
+          "collectionName": "Plants",
+          "characterIndex": 5,
+          "characterName": "Maple leaf",
+          "resourceLookupName": "Maple leaf",
+          "assetFolder": "plants",
+          "assetFilename": "maple leaf.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 4,
+          "collectionName": "Plants",
+          "characterIndex": 6,
+          "characterName": "Mushroom",
+          "resourceLookupName": "Mushroom",
+          "assetFolder": "plants",
+          "assetFilename": "mushroom.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 4,
+          "collectionName": "Plants",
+          "characterIndex": 7,
+          "characterName": "Pine cone",
+          "resourceLookupName": "Pine cone",
+          "assetFolder": "plants",
+          "assetFilename": "pine cone.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 4,
+          "collectionName": "Plants",
+          "characterIndex": 8,
+          "characterName": "Sunflower",
+          "resourceLookupName": "Sunflower",
+          "assetFolder": "plants",
+          "assetFilename": "sunflower.pdf",
+          "polygonOutlineKey": null
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Space",
+      "characters": [
+        {
+          "collectionIndex": 5,
+          "collectionName": "Space",
+          "characterIndex": 0,
+          "characterName": "Alien",
+          "resourceLookupName": "Alien",
+          "assetFolder": "space",
+          "assetFilename": "alien.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 5,
+          "collectionName": "Space",
+          "characterIndex": 1,
+          "characterName": "Earth",
+          "resourceLookupName": "Earth",
+          "assetFolder": "space",
+          "assetFilename": "earth.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 5,
+          "collectionName": "Space",
+          "characterIndex": 2,
+          "characterName": "Moon",
+          "resourceLookupName": "Moon",
+          "assetFolder": "space",
+          "assetFilename": "moon.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 5,
+          "collectionName": "Space",
+          "characterIndex": 3,
+          "characterName": "Planet",
+          "resourceLookupName": "Planet",
+          "assetFolder": "space",
+          "assetFilename": "planet.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 5,
+          "collectionName": "Space",
+          "characterIndex": 4,
+          "characterName": "Rocket",
+          "resourceLookupName": "Rocket",
+          "assetFolder": "space",
+          "assetFilename": "rocket.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 5,
+          "collectionName": "Space",
+          "characterIndex": 5,
+          "characterName": "Satellite",
+          "resourceLookupName": "Satellite",
+          "assetFolder": "space",
+          "assetFilename": "satellite.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 5,
+          "collectionName": "Space",
+          "characterIndex": 6,
+          "characterName": "Star",
+          "resourceLookupName": "Star",
+          "assetFolder": "space",
+          "assetFilename": "star.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 5,
+          "collectionName": "Space",
+          "characterIndex": 7,
+          "characterName": "Sun",
+          "resourceLookupName": "Sun",
+          "assetFolder": "space",
+          "assetFilename": "sun.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 5,
+          "collectionName": "Space",
+          "characterIndex": 8,
+          "characterName": "UFO",
+          "resourceLookupName": "UFO",
+          "assetFolder": "space",
+          "assetFilename": "UFO.pdf",
+          "polygonOutlineKey": null
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Sport",
+      "characters": [
+        {
+          "collectionIndex": 6,
+          "collectionName": "Sport",
+          "characterIndex": 0,
+          "characterName": "Baseball",
+          "resourceLookupName": "Baseball",
+          "assetFolder": "sport",
+          "assetFilename": "baseball.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 6,
+          "collectionName": "Sport",
+          "characterIndex": 1,
+          "characterName": "Basketball",
+          "resourceLookupName": "Basketball",
+          "assetFolder": "sport",
+          "assetFilename": "basketball.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 6,
+          "collectionName": "Sport",
+          "characterIndex": 2,
+          "characterName": "Beachball",
+          "resourceLookupName": "Beachball",
+          "assetFolder": "sport",
+          "assetFilename": "beachball.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 6,
+          "collectionName": "Sport",
+          "characterIndex": 3,
+          "characterName": "Football",
+          "resourceLookupName": "Football",
+          "assetFolder": "sport",
+          "assetFilename": "football.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 6,
+          "collectionName": "Sport",
+          "characterIndex": 4,
+          "characterName": "Rugby ball",
+          "resourceLookupName": "Rugby ball",
+          "assetFolder": "sport",
+          "assetFilename": "Rugby ball.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 6,
+          "collectionName": "Sport",
+          "characterIndex": 5,
+          "characterName": "Shuttlecock",
+          "resourceLookupName": "Shuttlecock",
+          "assetFolder": "sport",
+          "assetFilename": "shuttlecock.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 6,
+          "collectionName": "Sport",
+          "characterIndex": 6,
+          "characterName": "Soccer ball",
+          "resourceLookupName": "Soccer ball",
+          "assetFolder": "sport",
+          "assetFilename": "Soccer ball.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 6,
+          "collectionName": "Sport",
+          "characterIndex": 7,
+          "characterName": "Tennis ball",
+          "resourceLookupName": "Tennis ball",
+          "assetFolder": "sport",
+          "assetFilename": "Tennis ball.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 6,
+          "collectionName": "Sport",
+          "characterIndex": 8,
+          "characterName": "Volleyball",
+          "resourceLookupName": "Volleyball",
+          "assetFolder": "sport",
+          "assetFilename": "volleyball.pdf",
+          "polygonOutlineKey": null
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Vehicles",
+      "characters": [
+        {
+          "collectionIndex": 7,
+          "collectionName": "Vehicles",
+          "characterIndex": 0,
+          "characterName": "Aeroplane",
+          "resourceLookupName": "Aeroplane",
+          "assetFolder": "vehicles",
+          "assetFilename": "Aeroplane.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 7,
+          "collectionName": "Vehicles",
+          "characterIndex": 1,
+          "characterName": "Air rescue",
+          "resourceLookupName": "Air rescue",
+          "assetFolder": "vehicles",
+          "assetFilename": "Air rescue.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 7,
+          "collectionName": "Vehicles",
+          "characterIndex": 2,
+          "characterName": "Balloon",
+          "resourceLookupName": "Balloon",
+          "assetFolder": "vehicles",
+          "assetFilename": "balloon.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 7,
+          "collectionName": "Vehicles",
+          "characterIndex": 3,
+          "characterName": "Drone",
+          "resourceLookupName": "Drone",
+          "assetFolder": "vehicles",
+          "assetFilename": "Drone.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 7,
+          "collectionName": "Vehicles",
+          "characterIndex": 4,
+          "characterName": "Hang glider",
+          "resourceLookupName": "Hang glider",
+          "assetFolder": "vehicles",
+          "assetFilename": "Hang glider.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 7,
+          "collectionName": "Vehicles",
+          "characterIndex": 5,
+          "characterName": "Helicopter",
+          "resourceLookupName": "Helicopter",
+          "assetFolder": "vehicles",
+          "assetFilename": "Helicopter.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 7,
+          "collectionName": "Vehicles",
+          "characterIndex": 6,
+          "characterName": "Jet",
+          "resourceLookupName": "Jet",
+          "assetFolder": "vehicles",
+          "assetFilename": "jet.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 7,
+          "collectionName": "Vehicles",
+          "characterIndex": 7,
+          "characterName": "Paper plane",
+          "resourceLookupName": "Paper plane",
+          "assetFolder": "vehicles",
+          "assetFilename": "Paper plane.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 7,
+          "collectionName": "Vehicles",
+          "characterIndex": 8,
+          "characterName": "Zeppelin",
+          "resourceLookupName": "Zeppelin",
+          "assetFolder": "vehicles",
+          "assetFilename": "zeppelin.pdf",
+          "polygonOutlineKey": null
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Weather",
+      "characters": [
+        {
+          "collectionIndex": 8,
+          "collectionName": "Weather",
+          "characterIndex": 0,
+          "characterName": "Cloud",
+          "resourceLookupName": "Cloud",
+          "assetFolder": "weather",
+          "assetFilename": "cloud.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 8,
+          "collectionName": "Weather",
+          "characterIndex": 1,
+          "characterName": "Fireball",
+          "resourceLookupName": "Fireball",
+          "assetFolder": "weather",
+          "assetFilename": "Fireball.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 8,
+          "collectionName": "Weather",
+          "characterIndex": 2,
+          "characterName": "Lightning",
+          "resourceLookupName": "Lightning",
+          "assetFolder": "weather",
+          "assetFilename": "lightning.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 8,
+          "collectionName": "Weather",
+          "characterIndex": 3,
+          "characterName": "Raincloud",
+          "resourceLookupName": "Raincloud",
+          "assetFolder": "weather",
+          "assetFilename": "Raincloud.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 8,
+          "collectionName": "Weather",
+          "characterIndex": 4,
+          "characterName": "Raindrop",
+          "resourceLookupName": "Raindrop",
+          "assetFolder": "weather",
+          "assetFilename": "Raindrop.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 8,
+          "collectionName": "Weather",
+          "characterIndex": 5,
+          "characterName": "Snowflake",
+          "resourceLookupName": "Snowflake",
+          "assetFolder": "weather",
+          "assetFilename": "snowflake.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 8,
+          "collectionName": "Weather",
+          "characterIndex": 6,
+          "characterName": "Tornado",
+          "resourceLookupName": "Tornado",
+          "assetFolder": "weather",
+          "assetFilename": "tornado.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 8,
+          "collectionName": "Weather",
+          "characterIndex": 7,
+          "characterName": "Umbrella",
+          "resourceLookupName": "Umbrella",
+          "assetFolder": "weather",
+          "assetFilename": "umbrella.pdf",
+          "polygonOutlineKey": null
+        },
+        {
+          "collectionIndex": 8,
+          "collectionName": "Weather",
+          "characterIndex": 8,
+          "characterName": "Wind",
+          "resourceLookupName": "Wind",
+          "assetFolder": "weather",
+          "assetFilename": "wind.pdf",
+          "polygonOutlineKey": null
+        }
+      ]
+    }
+  ],
+  "proceduralShapes": [
+    {
+      "index": 0,
+      "name": "Rectangle",
+      "shapePackFile": "controller-shape-pack.json",
+      "generatorSpecFile": "controller-shape-pseudocode.md",
+      "referenceImplementation": "reference/controller_geometry.py",
+      "orientationRange": [
+        0,
+        8
+      ]
+    },
+    {
+      "index": 1,
+      "name": "Circular",
+      "shapePackFile": "controller-shape-pack.json",
+      "generatorSpecFile": "controller-shape-pseudocode.md",
+      "referenceImplementation": "reference/controller_geometry.py",
+      "orientationRange": [
+        0,
+        8
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Bins",
+      "shapePackFile": "controller-shape-pack.json",
+      "generatorSpecFile": "controller-shape-pseudocode.md",
+      "referenceImplementation": "reference/controller_geometry.py",
+      "orientationRange": [
+        0,
+        8
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Pachinko",
+      "shapePackFile": "controller-shape-pack.json",
+      "generatorSpecFile": "controller-shape-pseudocode.md",
+      "referenceImplementation": "reference/controller_geometry.py",
+      "orientationRange": [
+        0,
+        8
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Blocks",
+      "shapePackFile": "controller-shape-pack.json",
+      "generatorSpecFile": "controller-shape-pseudocode.md",
+      "referenceImplementation": "reference/controller_geometry.py",
+      "orientationRange": [
+        0,
+        8
+      ]
+    },
+    {
+      "index": 5,
+      "name": "ZigZag",
+      "shapePackFile": "controller-shape-pack.json",
+      "generatorSpecFile": "controller-shape-pseudocode.md",
+      "referenceImplementation": "reference/controller_geometry.py",
+      "orientationRange": [
+        0,
+        8
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Maze",
+      "shapePackFile": "controller-shape-pack.json",
+      "generatorSpecFile": "controller-shape-pseudocode.md",
+      "referenceImplementation": "reference/controller_geometry.py",
+      "orientationRange": [
+        0,
+        8
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Dividers",
+      "shapePackFile": "controller-shape-pack.json",
+      "generatorSpecFile": "controller-shape-pseudocode.md",
+      "referenceImplementation": "reference/controller_geometry.py",
+      "orientationRange": [
+        0,
+        8
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Containers",
+      "shapePackFile": "controller-shape-pack.json",
+      "generatorSpecFile": "controller-shape-pseudocode.md",
+      "referenceImplementation": "reference/controller_geometry.py",
+      "orientationRange": [
+        0,
+        8
+      ]
+    }
+  ]
+}

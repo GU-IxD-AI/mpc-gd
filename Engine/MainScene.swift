@@ -188,7 +188,20 @@ class PDFCache {
             return provider
         }
         
-        guard let path = Bundle.main.path(forResource: name, ofType: "pdf") ?? Bundle.main.path(forResource: name, ofType: "pdf", inDirectory: "Backgrounds") else { return nil }
+        let exactPath = Bundle.main.path(forResource: name, ofType: "pdf") ?? Bundle.main.path(forResource: name, ofType: "pdf", inDirectory: "Backgrounds")
+        // Character names are title-cased in characters.csv, but several source
+        // PDFs intentionally have lowercase filenames. Bundle resource lookup is
+        // case-sensitive on device, so fall back to a case-insensitive basename
+        // match without renaming the source assets.
+        let bundledPDFs = (Bundle.main.urls(forResourcesWithExtension: "pdf", subdirectory: nil) ?? [])
+            + (Bundle.main.urls(forResourcesWithExtension: "pdf", subdirectory: "Backgrounds") ?? [])
+        let caseInsensitivePath = bundledPDFs.first {
+            $0.deletingPathExtension().lastPathComponent.compare(name, options: .caseInsensitive) == .orderedSame
+        }?.path
+        guard let path = exactPath ?? caseInsensitivePath else {
+            Diagnostics.report("Missing bundled PDF resource: \(name).pdf")
+            return nil
+        }
         let url = URL(fileURLWithPath: path)
         guard let provider = CGDataProvider(url: url as CFURL) else { return nil }
         //        print(">> PDF File \(name) size = \(CFDataGetLength(provider.data!))")

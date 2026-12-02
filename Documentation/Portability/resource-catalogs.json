@@ -1,0 +1,1040 @@
+{
+  "format": "mpcgd-resource-catalogs",
+  "formatVersion": 1,
+  "sources": [
+    "Engine/Backgrounds/*.pdf",
+    "MainScene.backgroundIDs",
+    "Engine/Music/track-*",
+    "Engine/Music/ambiance/*",
+    "Engine/Music/sfx/*",
+    "MPCGDAudioPlayer"
+  ],
+  "backgrounds": {
+    "note": "backgroundChoice indexes backgrounds; backgroundShade indexes files. dayNightCycle == 0 uses backgroundShade statically. dayNightCycle == 1 starts at shade 0 then cycles 1..8; dayNightCycle == 2 starts at shade 0 then cycles 1..8,7..0. backgroundPack is encoded in the genome but not read by the gameplay loader.",
+    "backgroundPackConsumed": false,
+    "choices": [
+      {
+        "index": 0,
+        "stem": "CivicBioDome",
+        "files": [
+          "CivicBioDome0.pdf",
+          "CivicBioDome1.pdf",
+          "CivicBioDome2.pdf",
+          "CivicBioDome3.pdf",
+          "CivicBioDome4.pdf",
+          "CivicBioDome5.pdf",
+          "CivicBioDome6.pdf",
+          "CivicBioDome7.pdf",
+          "CivicBioDome8.pdf"
+        ]
+      },
+      {
+        "index": 1,
+        "stem": "HanamiLantern",
+        "files": [
+          "HanamiLantern0.pdf",
+          "HanamiLantern1.pdf",
+          "HanamiLantern2.pdf",
+          "HanamiLantern3.pdf",
+          "HanamiLantern4.pdf",
+          "HanamiLantern5.pdf",
+          "HanamiLantern6.pdf",
+          "HanamiLantern7.pdf",
+          "HanamiLantern8.pdf"
+        ]
+      },
+      {
+        "index": 2,
+        "stem": "MaghrebZellige",
+        "files": [
+          "MaghrebZellige0.pdf",
+          "MaghrebZellige1.pdf",
+          "MaghrebZellige2.pdf",
+          "MaghrebZellige3.pdf",
+          "MaghrebZellige4.pdf",
+          "MaghrebZellige5.pdf",
+          "MaghrebZellige6.pdf",
+          "MaghrebZellige7.pdf",
+          "MaghrebZellige8.pdf"
+        ]
+      },
+      {
+        "index": 3,
+        "stem": "NavajoSandPainting",
+        "files": [
+          "NavajoSandPainting0.pdf",
+          "NavajoSandPainting1.pdf",
+          "NavajoSandPainting2.pdf",
+          "NavajoSandPainting3.pdf",
+          "NavajoSandPainting4.pdf",
+          "NavajoSandPainting5.pdf",
+          "NavajoSandPainting6.pdf",
+          "NavajoSandPainting7.pdf",
+          "NavajoSandPainting8.pdf"
+        ]
+      },
+      {
+        "index": 4,
+        "stem": "NordicAurora",
+        "files": [
+          "NordicAurora0.pdf",
+          "NordicAurora1.pdf",
+          "NordicAurora2.pdf",
+          "NordicAurora3.pdf",
+          "NordicAurora4.pdf",
+          "NordicAurora5.pdf",
+          "NordicAurora6.pdf",
+          "NordicAurora7.pdf",
+          "NordicAurora8.pdf"
+        ]
+      },
+      {
+        "index": 5,
+        "stem": "OceanicTapa",
+        "files": [
+          "OceanicTapa0.pdf",
+          "OceanicTapa1.pdf",
+          "OceanicTapa2.pdf",
+          "OceanicTapa3.pdf",
+          "OceanicTapa4.pdf",
+          "OceanicTapa5.pdf",
+          "OceanicTapa6.pdf",
+          "OceanicTapa7.pdf",
+          "OceanicTapa8.pdf"
+        ]
+      },
+      {
+        "index": 6,
+        "stem": "SaffronMonsoon",
+        "files": [
+          "SaffronMonsoon0.pdf",
+          "SaffronMonsoon1.pdf",
+          "SaffronMonsoon2.pdf",
+          "SaffronMonsoon3.pdf",
+          "SaffronMonsoon4.pdf",
+          "SaffronMonsoon5.pdf",
+          "SaffronMonsoon6.pdf",
+          "SaffronMonsoon7.pdf",
+          "SaffronMonsoon8.pdf"
+        ]
+      },
+      {
+        "index": 7,
+        "stem": "YorubaIndigoGold",
+        "files": [
+          "YorubaIndigoGold0.pdf",
+          "YorubaIndigoGold1.pdf",
+          "YorubaIndigoGold2.pdf",
+          "YorubaIndigoGold3.pdf",
+          "YorubaIndigoGold4.pdf",
+          "YorubaIndigoGold5.pdf",
+          "YorubaIndigoGold6.pdf",
+          "YorubaIndigoGold7.pdf",
+          "YorubaIndigoGold8.pdf"
+        ]
+      },
+      {
+        "index": 8,
+        "stem": "AndeanWeave",
+        "files": [
+          "AndeanWeave0.pdf",
+          "AndeanWeave1.pdf",
+          "AndeanWeave2.pdf",
+          "AndeanWeave3.pdf",
+          "AndeanWeave4.pdf",
+          "AndeanWeave5.pdf",
+          "AndeanWeave6.pdf",
+          "AndeanWeave7.pdf",
+          "AndeanWeave8.pdf"
+        ]
+      }
+    ],
+    "unusedStems": [
+      "City"
+    ]
+  },
+  "soundtrack": {
+    "note": "soundtrackPack: 0 = silent, 1 = music, 2 = ambiance. For music, musicChoice picks the track and channels 1-5 pick files. For ambiance, ambiance1..5 index the ambiance table (0 = off).",
+    "packs": [
+      {
+        "soundtrackPack": 0,
+        "kind": "silent"
+      },
+      {
+        "soundtrackPack": 1,
+        "kind": "music",
+        "tracks": [
+          {
+            "musicChoice": 0,
+            "name": "Mystery",
+            "channels": [
+              {
+                "channel": 1,
+                "folder": "track-1",
+                "filename": "Music_1_1.m4a"
+              },
+              {
+                "channel": 2,
+                "folder": "track-1",
+                "filename": "Music_1_2.m4a"
+              },
+              {
+                "channel": 3,
+                "folder": "track-1",
+                "filename": "Music_1_3.m4a"
+              },
+              {
+                "channel": 4,
+                "folder": "track-1",
+                "filename": "Music_1_4.m4a"
+              },
+              {
+                "channel": 5,
+                "folder": "track-1",
+                "filename": "Music_1_5.m4a"
+              }
+            ]
+          },
+          {
+            "musicChoice": 1,
+            "name": "Journey",
+            "channels": [
+              {
+                "channel": 1,
+                "folder": "track-2",
+                "filename": "Music_2_1.m4a"
+              },
+              {
+                "channel": 2,
+                "folder": "track-2",
+                "filename": "Music_2_2.m4a"
+              },
+              {
+                "channel": 3,
+                "folder": "track-2",
+                "filename": "Music_2_3.m4a"
+              },
+              {
+                "channel": 4,
+                "folder": "track-2",
+                "filename": "Music_2_4.m4a"
+              },
+              {
+                "channel": 5,
+                "folder": "track-2",
+                "filename": "Music_2_5.m4a"
+              }
+            ]
+          },
+          {
+            "musicChoice": 2,
+            "name": "Racer",
+            "channels": [
+              {
+                "channel": 1,
+                "folder": "track-3",
+                "filename": "Music_3_1.m4a"
+              },
+              {
+                "channel": 2,
+                "folder": "track-3",
+                "filename": "Music_3_2.m4a"
+              },
+              {
+                "channel": 3,
+                "folder": "track-3",
+                "filename": "Music_3_3.m4a"
+              },
+              {
+                "channel": 4,
+                "folder": "track-3",
+                "filename": "Music_3_4.m4a"
+              },
+              {
+                "channel": 5,
+                "folder": "track-3",
+                "filename": "Music_3_5.m4a"
+              }
+            ]
+          },
+          {
+            "musicChoice": 3,
+            "name": "Trap",
+            "channels": [
+              {
+                "channel": 1,
+                "folder": "track-4",
+                "filename": "Music_4_1.m4a"
+              },
+              {
+                "channel": 2,
+                "folder": "track-4",
+                "filename": "Music_4_2.m4a"
+              },
+              {
+                "channel": 3,
+                "folder": "track-4",
+                "filename": "Music_4_3.m4a"
+              },
+              {
+                "channel": 4,
+                "folder": "track-4",
+                "filename": "Music_4_4.m4a"
+              },
+              {
+                "channel": 5,
+                "folder": "track-4",
+                "filename": "Music_4_5.m4a"
+              }
+            ]
+          },
+          {
+            "musicChoice": 4,
+            "name": "Jangle",
+            "channels": [
+              {
+                "channel": 1,
+                "folder": "track-5",
+                "filename": "Music_5_1.m4a"
+              },
+              {
+                "channel": 2,
+                "folder": "track-5",
+                "filename": "Music_5_2.m4a"
+              },
+              {
+                "channel": 3,
+                "folder": "track-5",
+                "filename": "Music_5_3.m4a"
+              },
+              {
+                "channel": 4,
+                "folder": "track-5",
+                "filename": "Music_5_4.m4a"
+              },
+              {
+                "channel": 5,
+                "folder": "track-5",
+                "filename": "Music_5_5.m4a"
+              }
+            ]
+          },
+          {
+            "musicChoice": 5,
+            "name": "Tink",
+            "channels": [
+              {
+                "channel": 1,
+                "folder": "track-6",
+                "filename": "Music_6_1.m4a"
+              },
+              {
+                "channel": 2,
+                "folder": "track-6",
+                "filename": "Music_6_2.m4a"
+              },
+              {
+                "channel": 3,
+                "folder": "track-6",
+                "filename": "Music_6_3.m4a"
+              },
+              {
+                "channel": 4,
+                "folder": "track-6",
+                "filename": "Music_6_4.m4a"
+              },
+              {
+                "channel": 5,
+                "folder": "track-6",
+                "filename": "Music_6_5.m4a"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "soundtrackPack": 2,
+        "kind": "ambiance",
+        "tracks": [
+          {
+            "index": 0,
+            "name": "Off",
+            "folder": null,
+            "filename": null
+          },
+          {
+            "index": 1,
+            "name": "Birds",
+            "folder": "animals",
+            "filename": "Birds.m4a"
+          },
+          {
+            "index": 2,
+            "name": "Frogs",
+            "folder": "animals",
+            "filename": "Frogs.m4a"
+          },
+          {
+            "index": 3,
+            "name": "Monkeys",
+            "folder": "animals",
+            "filename": "Monkeys.m4a"
+          },
+          {
+            "index": 4,
+            "name": "Owls",
+            "folder": "animals",
+            "filename": "Owls.m4a"
+          },
+          {
+            "index": 5,
+            "name": "Seagulls",
+            "folder": "animals",
+            "filename": "Seagulls.m4a"
+          },
+          {
+            "index": 6,
+            "name": "Sheep",
+            "folder": "animals",
+            "filename": "Sheep.m4a"
+          },
+          {
+            "index": 7,
+            "name": "Bats",
+            "folder": "insects",
+            "filename": "Bats.m4a"
+          },
+          {
+            "index": 8,
+            "name": "Bees",
+            "folder": "insects",
+            "filename": "Bees.m4a"
+          },
+          {
+            "index": 9,
+            "name": "Cicadas",
+            "folder": "insects",
+            "filename": "Cicadas.m4a"
+          },
+          {
+            "index": 10,
+            "name": "Jungle",
+            "folder": "insects",
+            "filename": "Jungle.m4a"
+          },
+          {
+            "index": 11,
+            "name": "Swarm",
+            "folder": "insects",
+            "filename": "Swarm.m4a"
+          },
+          {
+            "index": 12,
+            "name": "Wings",
+            "folder": "insects",
+            "filename": "Wings.m4a"
+          },
+          {
+            "index": 13,
+            "name": "Chimes",
+            "folder": "music",
+            "filename": "Chimes.m4a"
+          },
+          {
+            "index": 14,
+            "name": "Drums",
+            "folder": "music",
+            "filename": "Drums.m4a"
+          },
+          {
+            "index": 15,
+            "name": "Flute",
+            "folder": "music",
+            "filename": "Flute.m4a"
+          },
+          {
+            "index": 16,
+            "name": "Guitar",
+            "folder": "music",
+            "filename": "Guitar.m4a"
+          },
+          {
+            "index": 17,
+            "name": "Khim",
+            "folder": "music",
+            "filename": "Khim.m4a"
+          },
+          {
+            "index": 18,
+            "name": "Didge",
+            "folder": "music",
+            "filename": "Didge.m4a"
+          },
+          {
+            "index": 19,
+            "name": "Copter",
+            "folder": "vehicles",
+            "filename": "Copter.m4a"
+          },
+          {
+            "index": 20,
+            "name": "Drone",
+            "folder": "vehicles",
+            "filename": "Drone.m4a"
+          },
+          {
+            "index": 21,
+            "name": "Plane",
+            "folder": "vehicles",
+            "filename": "Plane.m4a"
+          },
+          {
+            "index": 22,
+            "name": "Siren",
+            "folder": "vehicles",
+            "filename": "Siren.m4a"
+          },
+          {
+            "index": 23,
+            "name": "Traffic",
+            "folder": "vehicles",
+            "filename": "Traffic.m4a"
+          },
+          {
+            "index": 24,
+            "name": "UFO",
+            "folder": "vehicles",
+            "filename": "UFO.m4a"
+          },
+          {
+            "index": 25,
+            "name": "Fire",
+            "folder": "weather",
+            "filename": "Fire.m4a"
+          },
+          {
+            "index": 26,
+            "name": "Rain",
+            "folder": "weather",
+            "filename": "Rain.m4a"
+          },
+          {
+            "index": 27,
+            "name": "Thunder",
+            "folder": "weather",
+            "filename": "Thunder.m4a"
+          },
+          {
+            "index": 28,
+            "name": "Water",
+            "folder": "weather",
+            "filename": "Water.m4a"
+          },
+          {
+            "index": 29,
+            "name": "Waves",
+            "folder": "weather",
+            "filename": "Waves.m4a"
+          },
+          {
+            "index": 30,
+            "name": "Wind",
+            "folder": "weather",
+            "filename": "Wind.m4a"
+          }
+        ]
+      }
+    ]
+  },
+  "sfx": {
+    "note": "sfxPack selects the folder. Bit i of sfxBooleans (LSB first) enables events[i]. Volumes: soundtrackMasterVolume/30, sfxVolume/63, channelVolume/30 for music and /61 for ambiance as written in the source.",
+    "packs": [
+      {
+        "sfxPack": 0,
+        "name": "8-bit",
+        "events": [
+          {
+            "bit": 0,
+            "event": "bounce",
+            "folder": "8bit",
+            "filename": "8-bit_bounce.aiff"
+          },
+          {
+            "bit": 1,
+            "event": "gain_points",
+            "folder": "8bit",
+            "filename": "8-bit_gain_points.aiff"
+          },
+          {
+            "bit": 2,
+            "event": "lose_points",
+            "folder": "8bit",
+            "filename": "8-bit_lose_points.aiff"
+          },
+          {
+            "bit": 3,
+            "event": "tap",
+            "folder": "8bit",
+            "filename": "8-bit_tap.aiff"
+          },
+          {
+            "bit": 4,
+            "event": "win_game",
+            "folder": "8bit",
+            "filename": "8-bit_win_game.aiff"
+          },
+          {
+            "bit": 5,
+            "event": "lose_game",
+            "folder": "8bit",
+            "filename": "8-bit_lose_game.aiff"
+          },
+          {
+            "bit": 6,
+            "event": "explode",
+            "folder": "8bit",
+            "filename": "8-bit_explode.aiff"
+          },
+          {
+            "bit": 7,
+            "event": "lose_life",
+            "folder": "8bit",
+            "filename": "8-bit_lose_life.aiff"
+          }
+        ]
+      },
+      {
+        "sfxPack": 1,
+        "name": "arcade",
+        "events": [
+          {
+            "bit": 0,
+            "event": "bounce",
+            "folder": "arcade",
+            "filename": "arcade_bounce.aiff"
+          },
+          {
+            "bit": 1,
+            "event": "gain_points",
+            "folder": "arcade",
+            "filename": "arcade_gain_points.aiff"
+          },
+          {
+            "bit": 2,
+            "event": "lose_points",
+            "folder": "arcade",
+            "filename": "arcade_lose_points.aiff"
+          },
+          {
+            "bit": 3,
+            "event": "tap",
+            "folder": "arcade",
+            "filename": "arcade_tap.aiff"
+          },
+          {
+            "bit": 4,
+            "event": "win_game",
+            "folder": "arcade",
+            "filename": "arcade_win_game.aiff"
+          },
+          {
+            "bit": 5,
+            "event": "lose_game",
+            "folder": "arcade",
+            "filename": "arcade_lose_game.aiff"
+          },
+          {
+            "bit": 6,
+            "event": "explode",
+            "folder": "arcade",
+            "filename": "arcade_explode.aiff"
+          },
+          {
+            "bit": 7,
+            "event": "lose_life",
+            "folder": "arcade",
+            "filename": "arcade_lose_life.aiff"
+          }
+        ]
+      },
+      {
+        "sfxPack": 2,
+        "name": "cartoon",
+        "events": [
+          {
+            "bit": 0,
+            "event": "bounce",
+            "folder": "cartoon",
+            "filename": "cartoon_bounce.aiff"
+          },
+          {
+            "bit": 1,
+            "event": "gain_points",
+            "folder": "cartoon",
+            "filename": "cartoon_gain_points.aiff"
+          },
+          {
+            "bit": 2,
+            "event": "lose_points",
+            "folder": "cartoon",
+            "filename": "cartoon_lose_points.aiff"
+          },
+          {
+            "bit": 3,
+            "event": "tap",
+            "folder": "cartoon",
+            "filename": "cartoon_tap.aiff"
+          },
+          {
+            "bit": 4,
+            "event": "win_game",
+            "folder": "cartoon",
+            "filename": "cartoon_win_game.aiff"
+          },
+          {
+            "bit": 5,
+            "event": "lose_game",
+            "folder": "cartoon",
+            "filename": "cartoon_lose_game.aiff"
+          },
+          {
+            "bit": 6,
+            "event": "explode",
+            "folder": "cartoon",
+            "filename": "cartoon_explode.aiff"
+          },
+          {
+            "bit": 7,
+            "event": "lose_life",
+            "folder": "cartoon",
+            "filename": "cartoon_lose_life.aiff"
+          }
+        ]
+      },
+      {
+        "sfxPack": 3,
+        "name": "drums",
+        "events": [
+          {
+            "bit": 0,
+            "event": "bounce",
+            "folder": "drums",
+            "filename": "drums_bounce.aiff"
+          },
+          {
+            "bit": 1,
+            "event": "gain_points",
+            "folder": "drums",
+            "filename": "drums_gain_points.aiff"
+          },
+          {
+            "bit": 2,
+            "event": "lose_points",
+            "folder": "drums",
+            "filename": "drums_lose_points.aiff"
+          },
+          {
+            "bit": 3,
+            "event": "tap",
+            "folder": "drums",
+            "filename": "drums_tap.aiff"
+          },
+          {
+            "bit": 4,
+            "event": "win_game",
+            "folder": "drums",
+            "filename": "drums_win_game.aiff"
+          },
+          {
+            "bit": 5,
+            "event": "lose_game",
+            "folder": "drums",
+            "filename": "drums_lose_game.aiff"
+          },
+          {
+            "bit": 6,
+            "event": "explode",
+            "folder": "drums",
+            "filename": "drums_explode.aiff"
+          },
+          {
+            "bit": 7,
+            "event": "lose_life",
+            "folder": "drums",
+            "filename": "drums_lose_life.aiff"
+          }
+        ]
+      },
+      {
+        "sfxPack": 4,
+        "name": "farm",
+        "events": [
+          {
+            "bit": 0,
+            "event": "bounce",
+            "folder": "farm",
+            "filename": "farm_bounce.aiff"
+          },
+          {
+            "bit": 1,
+            "event": "gain_points",
+            "folder": "farm",
+            "filename": "farm_gain_points.aiff"
+          },
+          {
+            "bit": 2,
+            "event": "lose_points",
+            "folder": "farm",
+            "filename": "farm_lose_points.aiff"
+          },
+          {
+            "bit": 3,
+            "event": "tap",
+            "folder": "farm",
+            "filename": "farm_tap.aiff"
+          },
+          {
+            "bit": 4,
+            "event": "win_game",
+            "folder": "farm",
+            "filename": "farm_win_game.aiff"
+          },
+          {
+            "bit": 5,
+            "event": "lose_game",
+            "folder": "farm",
+            "filename": "farm_lose_game.aiff"
+          },
+          {
+            "bit": 6,
+            "event": "explode",
+            "folder": "farm",
+            "filename": "farm_explode.aiff"
+          },
+          {
+            "bit": 7,
+            "event": "lose_life",
+            "folder": "farm",
+            "filename": "farm_lose_life.aiff"
+          }
+        ]
+      },
+      {
+        "sfxPack": 5,
+        "name": "glass",
+        "events": [
+          {
+            "bit": 0,
+            "event": "bounce",
+            "folder": "glass",
+            "filename": "glass_bounce.aiff"
+          },
+          {
+            "bit": 1,
+            "event": "gain_points",
+            "folder": "glass",
+            "filename": "glass_gain_points.aiff"
+          },
+          {
+            "bit": 2,
+            "event": "lose_points",
+            "folder": "glass",
+            "filename": "glass_lose_points.aiff"
+          },
+          {
+            "bit": 3,
+            "event": "tap",
+            "folder": "glass",
+            "filename": "glass_tap.aiff"
+          },
+          {
+            "bit": 4,
+            "event": "win_game",
+            "folder": "glass",
+            "filename": "glass_win_game.aiff"
+          },
+          {
+            "bit": 5,
+            "event": "lose_game",
+            "folder": "glass",
+            "filename": "glass_lose_game.aiff"
+          },
+          {
+            "bit": 6,
+            "event": "explode",
+            "folder": "glass",
+            "filename": "glass_explode.aiff"
+          },
+          {
+            "bit": 7,
+            "event": "lose_life",
+            "folder": "glass",
+            "filename": "glass_lose_life.aiff"
+          }
+        ]
+      },
+      {
+        "sfxPack": 6,
+        "name": "magic",
+        "events": [
+          {
+            "bit": 0,
+            "event": "bounce",
+            "folder": "magic",
+            "filename": "magic_bounce.aiff"
+          },
+          {
+            "bit": 1,
+            "event": "gain_points",
+            "folder": "magic",
+            "filename": "magic_gain_points.aiff"
+          },
+          {
+            "bit": 2,
+            "event": "lose_points",
+            "folder": "magic",
+            "filename": "magic_lose_points.aiff"
+          },
+          {
+            "bit": 3,
+            "event": "tap",
+            "folder": "magic",
+            "filename": "magic_tap.aiff"
+          },
+          {
+            "bit": 4,
+            "event": "win_game",
+            "folder": "magic",
+            "filename": "magic_win_game.aiff"
+          },
+          {
+            "bit": 5,
+            "event": "lose_game",
+            "folder": "magic",
+            "filename": "magic_lose_game.aiff"
+          },
+          {
+            "bit": 6,
+            "event": "explode",
+            "folder": "magic",
+            "filename": "magic_explode.aiff"
+          },
+          {
+            "bit": 7,
+            "event": "lose_life",
+            "folder": "magic",
+            "filename": "magic_lose_life.aiff"
+          }
+        ]
+      },
+      {
+        "sfxPack": 7,
+        "name": "space",
+        "events": [
+          {
+            "bit": 0,
+            "event": "bounce",
+            "folder": "space",
+            "filename": "space_bounce.aiff"
+          },
+          {
+            "bit": 1,
+            "event": "gain_points",
+            "folder": "space",
+            "filename": "space_gain_points.aiff"
+          },
+          {
+            "bit": 2,
+            "event": "lose_points",
+            "folder": "space",
+            "filename": "space_lose_points.aiff"
+          },
+          {
+            "bit": 3,
+            "event": "tap",
+            "folder": "space",
+            "filename": "space_tap.aiff"
+          },
+          {
+            "bit": 4,
+            "event": "win_game",
+            "folder": "space",
+            "filename": "space_win_game.aiff"
+          },
+          {
+            "bit": 5,
+            "event": "lose_game",
+            "folder": "space",
+            "filename": "space_lose_game.aiff"
+          },
+          {
+            "bit": 6,
+            "event": "explode",
+            "folder": "space",
+            "filename": "space_explode.aiff"
+          },
+          {
+            "bit": 7,
+            "event": "lose_life",
+            "folder": "space",
+            "filename": "space_lose_life.aiff"
+          }
+        ]
+      },
+      {
+        "sfxPack": 8,
+        "name": "sport",
+        "events": [
+          {
+            "bit": 0,
+            "event": "bounce",
+            "folder": "sport",
+            "filename": "sport_bounce.aiff"
+          },
+          {
+            "bit": 1,
+            "event": "gain_points",
+            "folder": "sport",
+            "filename": "sport_gain_points.aiff"
+          },
+          {
+            "bit": 2,
+            "event": "lose_points",
+            "folder": "sport",
+            "filename": "sport_lose_points.aiff"
+          },
+          {
+            "bit": 3,
+            "event": "tap",
+            "folder": "sport",
+            "filename": "sport_tap.aiff"
+          },
+          {
+            "bit": 4,
+            "event": "win_game",
+            "folder": "sport",
+            "filename": "sport_win_game.aiff"
+          },
+          {
+            "bit": 5,
+            "event": "lose_game",
+            "folder": "sport",
+            "filename": "sport_lose_game.aiff"
+          },
+          {
+            "bit": 6,
+            "event": "explode",
+            "folder": "sport",
+            "filename": "sport_explode.aiff"
+          },
+          {
+            "bit": 7,
+            "event": "lose_life",
+            "folder": "sport",
+            "filename": "sport_lose_life.aiff"
+          }
+        ]
+      }
+    ]
+  }
+}

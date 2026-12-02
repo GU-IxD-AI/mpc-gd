@@ -4979,13 +4979,19 @@ class GeneratorScreen: HKComponent{
     
     func getBlueBall(_ size: CGSize) -> SKSpriteNode{
         let imageName = CharacterIconHandler.getCharacterName(collectionNum: liveMPCGDGenome.blueBallCollection, characterNum: liveMPCGDGenome.blueBallChoice)
-        let image = PDFImage(named: imageName, size: size)!
+        guard let image = PDFImage(named: imageName, size: size) else {
+            Diagnostics.report("Could not load blue character PDF: \(imageName)")
+            return SKSpriteNode(color: .blue, size: size)
+        }
         return SKSpriteNode(texture: SKTexture(image: image))
     }
-    
+
     func getWhiteBall(_ size: CGSize) -> SKSpriteNode{
         let imageName = CharacterIconHandler.getCharacterName(collectionNum: liveMPCGDGenome.whiteBallCollection, characterNum: liveMPCGDGenome.whiteBallChoice)
-        let image = PDFImage(named: imageName, size: size)!
+        guard let image = PDFImage(named: imageName, size: size) else {
+            Diagnostics.report("Could not load white character PDF: \(imageName)")
+            return SKSpriteNode(color: .white, size: size)
+        }
         return SKSpriteNode(texture: SKTexture(image: image))
     }
     

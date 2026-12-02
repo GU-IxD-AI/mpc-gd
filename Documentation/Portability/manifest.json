@@ -1,0 +1,1148 @@
+{
+  "format": "mpcgd-preset-export-manifest",
+  "formatVersion": 3,
+  "gameCount": 153,
+  "decodeStatusCounts": {
+    "decoded": 153
+  },
+  "presetSetChecksum": "f825992c6af0a984f803ea4ab7b0ba666655badaa8128bca30ce672296797d62",
+  "presetSetChecksumScope": "SHA-256 of the ordered [sourcePack, sourceLine, name, chromosome] tuples.",
+  "sourceFileChecksums": {
+    "Engine/Presets/Stock Games.txt": "4b13ae95a93ac5946b2cfe1bc8350d07d5e9d5736adde5531ef160751dc71618",
+    "Engine/Presets/Fast Games.txt": "2486b14a90c200f9f4c2320e5d67aa10db26e5d2cfc5e24b9458537788ce10ca",
+    "Engine/Presets/Skilful Games.txt": "0438df996eb77c594ef879d10d28675c1568839952e3cf47b69f6698b4df40da",
+    "Engine/Presets/Tricky Games.txt": "3645a0f0a8c80631c64bac27bcaba92c833433834357c868e2b064d8fe4cd257",
+    "Engine/Presets/StudyPack.txt": "fafe32e5e0624a68bcb6a3cd5b039efd563283d8bad72e0172ba9423214549c1",
+    "Engine/Presets/Generated Games.txt": "b50413c399916540f1e031c5f35f460598292aca3be1f03619d41c86f4dd922b",
+    "Engine/StockForInspiration.txt": "2b1034974f5f59449e3c9073227aa8e465c8ef2b514da6d5775738fedd6d04ea",
+    "Simple Games.txt": "7f8c2d37d3a36e904a052b6b45f913129b58255a07172f1751d3c9f08474ffbe"
+  },
+  "sourceFileChecksumScope": "SHA-256 of the raw preset file bytes, for all eight sources.",
+  "sources": [
+    {
+      "id": "stock-games",
+      "file": "Engine/Presets/Stock Games.txt",
+      "games": 5
+    },
+    {
+      "id": "fast-games",
+      "file": "Engine/Presets/Fast Games.txt",
+      "games": 8
+    },
+    {
+      "id": "skilful-games",
+      "file": "Engine/Presets/Skilful Games.txt",
+      "games": 8
+    },
+    {
+      "id": "tricky-games",
+      "file": "Engine/Presets/Tricky Games.txt",
+      "games": 8
+    },
+    {
+      "id": "study-pack",
+      "file": "Engine/Presets/StudyPack.txt",
+      "games": 4
+    },
+    {
+      "id": "generated-games",
+      "file": "Engine/Presets/Generated Games.txt",
+      "games": 78
+    },
+    {
+      "id": "stock-for-inspiration",
+      "file": "Engine/StockForInspiration.txt",
+      "games": 34
+    },
+    {
+      "id": "simple-games",
+      "file": "Simple Games.txt",
+      "games": 8
+    }
+  ],
+  "supportingFiles": {
+    "mappingSpec": "mapping-spec.md",
+    "bitmaskSpec": "bitmask-mapping.md",
+    "controllerShapeCatalog": "controller-shape-pack.json",
+    "controllerShapeSpec": "controller-shape-pseudocode.md",
+    "controllerReference": "reference/controller_geometry.py",
+    "controllerGolden": "reference/controller-golden.json",
+    "controllerAssets": "controller-assets-map.json",
+    "characterCollision": "character-collision.json",
+    "colourTables": "colour-tables.json",
+    "resourceCatalogs": "resource-catalogs.json"
+  },
+  "games": [
+    {
+      "name": "SAFE PASSAGE",
+      "sourcePack": "stock-games",
+      "sourceFile": "Engine/Presets/Stock Games.txt",
+      "sourceLine": 1,
+      "file": "games/stock-games--001-safe-passage.json"
+    },
+    {
+      "name": "DA WHITE STUFF",
+      "sourcePack": "stock-games",
+      "sourceFile": "Engine/Presets/Stock Games.txt",
+      "sourceLine": 2,
+      "file": "games/stock-games--002-da-white-stuff.json"
+    },
+    {
+      "name": "GIANT LEAP",
+      "sourcePack": "stock-games",
+      "sourceFile": "Engine/Presets/Stock Games.txt",
+      "sourceLine": 3,
+      "file": "games/stock-games--003-giant-leap.json"
+    },
+    {
+      "name": "OCTO PLUS",
+      "sourcePack": "stock-games",
+      "sourceFile": "Engine/Presets/Stock Games.txt",
+      "sourceLine": 4,
+      "file": "games/stock-games--004-octo-plus.json"
+    },
+    {
+      "name": "HORSE JUMP",
+      "sourcePack": "stock-games",
+      "sourceFile": "Engine/Presets/Stock Games.txt",
+      "sourceLine": 5,
+      "file": "games/stock-games--005-horse-jump.json"
+    },
+    {
+      "name": "DODGE BALL",
+      "sourcePack": "fast-games",
+      "sourceFile": "Engine/Presets/Fast Games.txt",
+      "sourceLine": 1,
+      "file": "games/fast-games--001-dodge-ball.json"
+    },
+    {
+      "name": "HONEY TRAP",
+      "sourcePack": "fast-games",
+      "sourceFile": "Engine/Presets/Fast Games.txt",
+      "sourceLine": 2,
+      "file": "games/fast-games--002-honey-trap.json"
+    },
+    {
+      "name": "MONKEY SPLAT",
+      "sourcePack": "fast-games",
+      "sourceFile": "Engine/Presets/Fast Games.txt",
+      "sourceLine": 3,
+      "file": "games/fast-games--003-monkey-splat.json"
+    },
+    {
+      "name": "BUG DROP",
+      "sourcePack": "fast-games",
+      "sourceFile": "Engine/Presets/Fast Games.txt",
+      "sourceLine": 4,
+      "file": "games/fast-games--004-bug-drop.json"
+    },
+    {
+      "name": "CHICK O LETTA",
+      "sourcePack": "fast-games",
+      "sourceFile": "Engine/Presets/Fast Games.txt",
+      "sourceLine": 5,
+      "file": "games/fast-games--005-chick-o-letta.json"
+    },
+    {
+      "name": "HOGGING IT",
+      "sourcePack": "fast-games",
+      "sourceFile": "Engine/Presets/Fast Games.txt",
+      "sourceLine": 6,
+      "file": "games/fast-games--006-hogging-it.json"
+    },
+    {
+      "name": "LEAP FROG",
+      "sourcePack": "fast-games",
+      "sourceFile": "Engine/Presets/Fast Games.txt",
+      "sourceLine": 7,
+      "file": "games/fast-games--007-leap-frog.json"
+    },
+    {
+      "name": "PUSH HUPPY",
+      "sourcePack": "fast-games",
+      "sourceFile": "Engine/Presets/Fast Games.txt",
+      "sourceLine": 8,
+      "file": "games/fast-games--008-push-huppy.json"
+    },
+    {
+      "name": "FALLING STAR",
+      "sourcePack": "skilful-games",
+      "sourceFile": "Engine/Presets/Skilful Games.txt",
+      "sourceLine": 1,
+      "file": "games/skilful-games--001-falling-star.json"
+    },
+    {
+      "name": "TAP DRAGON",
+      "sourcePack": "skilful-games",
+      "sourceFile": "Engine/Presets/Skilful Games.txt",
+      "sourceLine": 2,
+      "file": "games/skilful-games--002-tap-dragon.json"
+    },
+    {
+      "name": "RIGHT ANGLES",
+      "sourcePack": "skilful-games",
+      "sourceFile": "Engine/Presets/Skilful Games.txt",
+      "sourceLine": 3,
+      "file": "games/skilful-games--003-right-angles.json"
+    },
+    {
+      "name": "BEAK OUT",
+      "sourcePack": "skilful-games",
+      "sourceFile": "Engine/Presets/Skilful Games.txt",
+      "sourceLine": 4,
+      "file": "games/skilful-games--004-beak-out.json"
+    },
+    {
+      "name": "FROGGA !",
+      "sourcePack": "skilful-games",
+      "sourceFile": "Engine/Presets/Skilful Games.txt",
+      "sourceLine": 5,
+      "file": "games/skilful-games--005-frogga.json"
+    },
+    {
+      "name": "OUTTA WATER",
+      "sourcePack": "skilful-games",
+      "sourceFile": "Engine/Presets/Skilful Games.txt",
+      "sourceLine": 6,
+      "file": "games/skilful-games--006-outta-water.json"
+    },
+    {
+      "name": "DRONING ON",
+      "sourcePack": "skilful-games",
+      "sourceFile": "Engine/Presets/Skilful Games.txt",
+      "sourceLine": 7,
+      "file": "games/skilful-games--007-droning-on.json"
+    },
+    {
+      "name": "LEAF IT",
+      "sourcePack": "skilful-games",
+      "sourceFile": "Engine/Presets/Skilful Games.txt",
+      "sourceLine": 8,
+      "file": "games/skilful-games--008-leaf-it.json"
+    },
+    {
+      "name": "MINE FIELD",
+      "sourcePack": "tricky-games",
+      "sourceFile": "Engine/Presets/Tricky Games.txt",
+      "sourceLine": 1,
+      "file": "games/tricky-games--001-mine-field.json"
+    },
+    {
+      "name": "LET IT SNOW",
+      "sourcePack": "tricky-games",
+      "sourceFile": "Engine/Presets/Tricky Games.txt",
+      "sourceLine": 2,
+      "file": "games/tricky-games--002-let-it-snow.json"
+    },
+    {
+      "name": "PEQUEN O",
+      "sourcePack": "tricky-games",
+      "sourceFile": "Engine/Presets/Tricky Games.txt",
+      "sourceLine": 3,
+      "file": "games/tricky-games--003-pequen-o.json"
+    },
+    {
+      "name": "COPTER WARZ",
+      "sourcePack": "tricky-games",
+      "sourceFile": "Engine/Presets/Tricky Games.txt",
+      "sourceLine": 4,
+      "file": "games/tricky-games--004-copter-warz.json"
+    },
+    {
+      "name": "ELE FUN TIME",
+      "sourcePack": "tricky-games",
+      "sourceFile": "Engine/Presets/Tricky Games.txt",
+      "sourceLine": 5,
+      "file": "games/tricky-games--005-ele-fun-time.json"
+    },
+    {
+      "name": "EXPLODEY BIRD",
+      "sourcePack": "tricky-games",
+      "sourceFile": "Engine/Presets/Tricky Games.txt",
+      "sourceLine": 6,
+      "file": "games/tricky-games--006-explodey-bird.json"
+    },
+    {
+      "name": "RIGHT ONES IN",
+      "sourcePack": "tricky-games",
+      "sourceFile": "Engine/Presets/Tricky Games.txt",
+      "sourceLine": 7,
+      "file": "games/tricky-games--007-right-ones-in.json"
+    },
+    {
+      "name": "PANDA MONIUM",
+      "sourcePack": "tricky-games",
+      "sourceFile": "Engine/Presets/Tricky Games.txt",
+      "sourceLine": 8,
+      "file": "games/tricky-games--008-panda-monium.json"
+    },
+    {
+      "name": "FISH BOWL",
+      "sourcePack": "study-pack",
+      "sourceFile": "Engine/Presets/StudyPack.txt",
+      "sourceLine": 1,
+      "file": "games/study-pack--001-fish-bowl.json"
+    },
+    {
+      "name": "KEEPY UPPY",
+      "sourcePack": "study-pack",
+      "sourceFile": "Engine/Presets/StudyPack.txt",
+      "sourceLine": 2,
+      "file": "games/study-pack--002-keepy-uppy.json"
+    },
+    {
+      "name": "FALLING STAR",
+      "sourcePack": "study-pack",
+      "sourceFile": "Engine/Presets/StudyPack.txt",
+      "sourceLine": 3,
+      "file": "games/study-pack--003-falling-star.json"
+    },
+    {
+      "name": "MINE FIELD",
+      "sourcePack": "study-pack",
+      "sourceFile": "Engine/Presets/StudyPack.txt",
+      "sourceLine": 4,
+      "file": "games/study-pack--004-mine-field.json"
+    },
+    {
+      "name": "COOL KOALA",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 1,
+      "file": "games/generated-games--001-cool-koala.json"
+    },
+    {
+      "name": "SEEK N DESTROY",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 2,
+      "file": "games/generated-games--002-seek-n-destroy.json"
+    },
+    {
+      "name": "BUG SNOOKER",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 3,
+      "file": "games/generated-games--003-bug-snooker.json"
+    },
+    {
+      "name": "NELLIE PHANT",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 4,
+      "file": "games/generated-games--004-nellie-phant.json"
+    },
+    {
+      "name": "FIXER UPPER",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 5,
+      "file": "games/generated-games--005-fixer-upper.json"
+    },
+    {
+      "name": "FIXED UP",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 6,
+      "file": "games/generated-games--006-fixed-up.json"
+    },
+    {
+      "name": "PILE UP",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 7,
+      "file": "games/generated-games--007-pile-up.json"
+    },
+    {
+      "name": "SHUFFLE UP",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 8,
+      "file": "games/generated-games--008-shuffle-up.json"
+    },
+    {
+      "name": "ALSO DUFF",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 9,
+      "file": "games/generated-games--009-also-duff.json"
+    },
+    {
+      "name": "WHACK A",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 10,
+      "file": "games/generated-games--010-whack-a.json"
+    },
+    {
+      "name": "CONER STONER",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 11,
+      "file": "games/generated-games--011-coner-stoner.json"
+    },
+    {
+      "name": "NO COLLISIONS",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 12,
+      "file": "games/generated-games--012-no-collisions.json"
+    },
+    {
+      "name": "TOO EASY",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 13,
+      "file": "games/generated-games--013-too-easy.json"
+    },
+    {
+      "name": "KNOCK DOWN",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 14,
+      "file": "games/generated-games--014-knock-down.json"
+    },
+    {
+      "name": "HOG SOUP",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 15,
+      "file": "games/generated-games--015-hog-soup.json"
+    },
+    {
+      "name": "TOO EASY TOO",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 16,
+      "file": "games/generated-games--016-too-easy-too.json"
+    },
+    {
+      "name": "BFLY STOMP",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 17,
+      "file": "games/generated-games--017-bfly-stomp.json"
+    },
+    {
+      "name": "BIRD & BEAST",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 18,
+      "file": "games/generated-games--018-bird-beast.json"
+    },
+    {
+      "name": "BAD 1",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 19,
+      "file": "games/generated-games--019-bad-1.json"
+    },
+    {
+      "name": "KNOCK ON",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 20,
+      "file": "games/generated-games--020-knock-on.json"
+    },
+    {
+      "name": "TOO EASY1",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 21,
+      "file": "games/generated-games--021-too-easy1.json"
+    },
+    {
+      "name": "BAD 2",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 22,
+      "file": "games/generated-games--022-bad-2.json"
+    },
+    {
+      "name": "WAITING GAME",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 23,
+      "file": "games/generated-games--023-waiting-game.json"
+    },
+    {
+      "name": "BAD 3",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 24,
+      "file": "games/generated-games--024-bad-3.json"
+    },
+    {
+      "name": "CHICK CHASE",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 25,
+      "file": "games/generated-games--025-chick-chase.json"
+    },
+    {
+      "name": "BAD 4",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 26,
+      "file": "games/generated-games--026-bad-4.json"
+    },
+    {
+      "name": "BAD 5",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 27,
+      "file": "games/generated-games--027-bad-5.json"
+    },
+    {
+      "name": "BAD 6",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 28,
+      "file": "games/generated-games--028-bad-6.json"
+    },
+    {
+      "name": "BAD 7",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 29,
+      "file": "games/generated-games--029-bad-7.json"
+    },
+    {
+      "name": "TOO EASY",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 30,
+      "file": "games/generated-games--030-too-easy.json"
+    },
+    {
+      "name": "BAD 8",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 31,
+      "file": "games/generated-games--031-bad-8.json"
+    },
+    {
+      "name": "TOO EASY",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 32,
+      "file": "games/generated-games--032-too-easy.json"
+    },
+    {
+      "name": "TOO EASY",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 33,
+      "file": "games/generated-games--033-too-easy.json"
+    },
+    {
+      "name": "CORNERZ",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 34,
+      "file": "games/generated-games--034-cornerz.json"
+    },
+    {
+      "name": "NEW GAME",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 35,
+      "file": "games/generated-games--035-new-game.json"
+    },
+    {
+      "name": "FIRE JUMPA",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 36,
+      "file": "games/generated-games--036-fire-jumpa.json"
+    },
+    {
+      "name": "NEW GAME",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 37,
+      "file": "games/generated-games--037-new-game.json"
+    },
+    {
+      "name": "NEW GAME",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 38,
+      "file": "games/generated-games--038-new-game.json"
+    },
+    {
+      "name": "NEW GAME",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 39,
+      "file": "games/generated-games--039-new-game.json"
+    },
+    {
+      "name": "GRAPE GRIPE",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 41,
+      "file": "games/generated-games--041-grape-gripe.json"
+    },
+    {
+      "name": "SEEK N DESTROY",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 42,
+      "file": "games/generated-games--042-seek-n-destroy.json"
+    },
+    {
+      "name": "BUG SNOOKER",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 43,
+      "file": "games/generated-games--043-bug-snooker.json"
+    },
+    {
+      "name": "NELLIE PHANT",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 44,
+      "file": "games/generated-games--044-nellie-phant.json"
+    },
+    {
+      "name": "FIXER UPPER",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 45,
+      "file": "games/generated-games--045-fixer-upper.json"
+    },
+    {
+      "name": "FIXED UP",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 46,
+      "file": "games/generated-games--046-fixed-up.json"
+    },
+    {
+      "name": "PILE UP",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 47,
+      "file": "games/generated-games--047-pile-up.json"
+    },
+    {
+      "name": "SHUFFLE UP",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 48,
+      "file": "games/generated-games--048-shuffle-up.json"
+    },
+    {
+      "name": "ALSO DUFF",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 49,
+      "file": "games/generated-games--049-also-duff.json"
+    },
+    {
+      "name": "WHACK A",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 50,
+      "file": "games/generated-games--050-whack-a.json"
+    },
+    {
+      "name": "CONER STONER",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 51,
+      "file": "games/generated-games--051-coner-stoner.json"
+    },
+    {
+      "name": "NO COLLISIONS",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 52,
+      "file": "games/generated-games--052-no-collisions.json"
+    },
+    {
+      "name": "TOO EASY",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 53,
+      "file": "games/generated-games--053-too-easy.json"
+    },
+    {
+      "name": "KNOCK DOWN",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 54,
+      "file": "games/generated-games--054-knock-down.json"
+    },
+    {
+      "name": "HOG SOUP",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 55,
+      "file": "games/generated-games--055-hog-soup.json"
+    },
+    {
+      "name": "TOO EASY TOO",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 56,
+      "file": "games/generated-games--056-too-easy-too.json"
+    },
+    {
+      "name": "BFLY STOMP",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 57,
+      "file": "games/generated-games--057-bfly-stomp.json"
+    },
+    {
+      "name": "BIRD & BEAST",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 58,
+      "file": "games/generated-games--058-bird-beast.json"
+    },
+    {
+      "name": "BAD 1",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 59,
+      "file": "games/generated-games--059-bad-1.json"
+    },
+    {
+      "name": "KNOCK ON",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 60,
+      "file": "games/generated-games--060-knock-on.json"
+    },
+    {
+      "name": "TOO EASY1",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 61,
+      "file": "games/generated-games--061-too-easy1.json"
+    },
+    {
+      "name": "BAD 2",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 62,
+      "file": "games/generated-games--062-bad-2.json"
+    },
+    {
+      "name": "WAITING GAME",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 63,
+      "file": "games/generated-games--063-waiting-game.json"
+    },
+    {
+      "name": "BAD 3",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 64,
+      "file": "games/generated-games--064-bad-3.json"
+    },
+    {
+      "name": "CHICK CHASE",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 65,
+      "file": "games/generated-games--065-chick-chase.json"
+    },
+    {
+      "name": "BAD 4",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 66,
+      "file": "games/generated-games--066-bad-4.json"
+    },
+    {
+      "name": "BAD 5",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 67,
+      "file": "games/generated-games--067-bad-5.json"
+    },
+    {
+      "name": "BAD 6",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 68,
+      "file": "games/generated-games--068-bad-6.json"
+    },
+    {
+      "name": "BAD 7",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 69,
+      "file": "games/generated-games--069-bad-7.json"
+    },
+    {
+      "name": "TOO EASY",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 70,
+      "file": "games/generated-games--070-too-easy.json"
+    },
+    {
+      "name": "BAD 8",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 71,
+      "file": "games/generated-games--071-bad-8.json"
+    },
+    {
+      "name": "TOO EASY",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 72,
+      "file": "games/generated-games--072-too-easy.json"
+    },
+    {
+      "name": "TOO EASY",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 73,
+      "file": "games/generated-games--073-too-easy.json"
+    },
+    {
+      "name": "CORNERZ",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 74,
+      "file": "games/generated-games--074-cornerz.json"
+    },
+    {
+      "name": "NEW GAME",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 75,
+      "file": "games/generated-games--075-new-game.json"
+    },
+    {
+      "name": "FIRE JUMPA",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 76,
+      "file": "games/generated-games--076-fire-jumpa.json"
+    },
+    {
+      "name": "NEW GAME",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 77,
+      "file": "games/generated-games--077-new-game.json"
+    },
+    {
+      "name": "NEW GAME",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 78,
+      "file": "games/generated-games--078-new-game.json"
+    },
+    {
+      "name": "NEW GAME",
+      "sourcePack": "generated-games",
+      "sourceFile": "Engine/Presets/Generated Games.txt",
+      "sourceLine": 79,
+      "file": "games/generated-games--079-new-game.json"
+    },
+    {
+      "name": "KEEPY UPPY",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 1,
+      "file": "games/stock-for-inspiration--001-keepy-uppy.json"
+    },
+    {
+      "name": "TAP DRAGON",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 2,
+      "file": "games/stock-for-inspiration--002-tap-dragon.json"
+    },
+    {
+      "name": "FLY BY",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 3,
+      "file": "games/stock-for-inspiration--003-fly-by.json"
+    },
+    {
+      "name": "BUG DROP",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 4,
+      "file": "games/stock-for-inspiration--004-bug-drop.json"
+    },
+    {
+      "name": "LEAF IT",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 5,
+      "file": "games/stock-for-inspiration--005-leaf-it.json"
+    },
+    {
+      "name": "FISH BOWL",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 6,
+      "file": "games/stock-for-inspiration--006-fish-bowl.json"
+    },
+    {
+      "name": "EMMA",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 7,
+      "file": "games/stock-for-inspiration--007-emma.json"
+    },
+    {
+      "name": "OCTO PLUS",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 8,
+      "file": "games/stock-for-inspiration--008-octo-plus.json"
+    },
+    {
+      "name": "CHICK O LETTA",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 9,
+      "file": "games/stock-for-inspiration--009-chick-o-letta.json"
+    },
+    {
+      "name": "HOGGING IT",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 10,
+      "file": "games/stock-for-inspiration--010-hogging-it.json"
+    },
+    {
+      "name": "DODGE BALL",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 11,
+      "file": "games/stock-for-inspiration--011-dodge-ball.json"
+    },
+    {
+      "name": "HONEY TRAP",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 12,
+      "file": "games/stock-for-inspiration--012-honey-trap.json"
+    },
+    {
+      "name": "MONKEY SPLAT",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 13,
+      "file": "games/stock-for-inspiration--013-monkey-splat.json"
+    },
+    {
+      "name": "FALLING STAR",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 14,
+      "file": "games/stock-for-inspiration--014-falling-star.json"
+    },
+    {
+      "name": "RIGHT ANGLES",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 15,
+      "file": "games/stock-for-inspiration--015-right-angles.json"
+    },
+    {
+      "name": "BEAK OUT",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 16,
+      "file": "games/stock-for-inspiration--016-beak-out.json"
+    },
+    {
+      "name": "LET IT SNOW",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 17,
+      "file": "games/stock-for-inspiration--017-let-it-snow.json"
+    },
+    {
+      "name": "PEQUEN O",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 18,
+      "file": "games/stock-for-inspiration--018-pequen-o.json"
+    },
+    {
+      "name": "COPTER WARZ",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 19,
+      "file": "games/stock-for-inspiration--019-copter-warz.json"
+    },
+    {
+      "name": "MINE FIELD",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 20,
+      "file": "games/stock-for-inspiration--020-mine-field.json"
+    },
+    {
+      "name": "DA WHITE STUFF",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 21,
+      "file": "games/stock-for-inspiration--021-da-white-stuff.json"
+    },
+    {
+      "name": "LEAP FROG",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 22,
+      "file": "games/stock-for-inspiration--022-leap-frog.json"
+    },
+    {
+      "name": "FROGGA",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 23,
+      "file": "games/stock-for-inspiration--023-frogga.json"
+    },
+    {
+      "name": "GIANT LEAP",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 24,
+      "file": "games/stock-for-inspiration--024-giant-leap.json"
+    },
+    {
+      "name": "PUSH HUPPY",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 25,
+      "file": "games/stock-for-inspiration--025-push-huppy.json"
+    },
+    {
+      "name": "RIGHT ONES IN",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 26,
+      "file": "games/stock-for-inspiration--026-right-ones-in.json"
+    },
+    {
+      "name": "OUTTA WATER",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 27,
+      "file": "games/stock-for-inspiration--027-outta-water.json"
+    },
+    {
+      "name": "ELE FUN TIME",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 28,
+      "file": "games/stock-for-inspiration--028-ele-fun-time.json"
+    },
+    {
+      "name": "SAFE PASSAGE",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 29,
+      "file": "games/stock-for-inspiration--029-safe-passage.json"
+    },
+    {
+      "name": "DRONING ON",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 30,
+      "file": "games/stock-for-inspiration--030-droning-on.json"
+    },
+    {
+      "name": "HORSE JUMP",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 31,
+      "file": "games/stock-for-inspiration--031-horse-jump.json"
+    },
+    {
+      "name": "EXPLODEY BIRD",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 32,
+      "file": "games/stock-for-inspiration--032-explodey-bird.json"
+    },
+    {
+      "name": "PIG HEADED",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 33,
+      "file": "games/stock-for-inspiration--033-pig-headed.json"
+    },
+    {
+      "name": "GRAPE GRIPE",
+      "sourcePack": "stock-for-inspiration",
+      "sourceFile": "Engine/StockForInspiration.txt",
+      "sourceLine": 34,
+      "file": "games/stock-for-inspiration--034-grape-gripe.json"
+    },
+    {
+      "name": "KEEPY UPPY",
+      "sourcePack": "simple-games",
+      "sourceFile": "Simple Games.txt",
+      "sourceLine": 1,
+      "file": "games/simple-games--001-keepy-uppy.json"
+    },
+    {
+      "name": "FLY BY",
+      "sourcePack": "simple-games",
+      "sourceFile": "Simple Games.txt",
+      "sourceLine": 2,
+      "file": "games/simple-games--002-fly-by.json"
+    },
+    {
+      "name": "FISH BOWL",
+      "sourcePack": "simple-games",
+      "sourceFile": "Simple Games.txt",
+      "sourceLine": 3,
+      "file": "games/simple-games--003-fish-bowl.json"
+    },
+    {
+      "name": "PIG HEADED",
+      "sourcePack": "simple-games",
+      "sourceFile": "Simple Games.txt",
+      "sourceLine": 4,
+      "file": "games/simple-games--004-pig-headed.json"
+    },
+    {
+      "name": "GRAPE GRIPE",
+      "sourcePack": "simple-games",
+      "sourceFile": "Simple Games.txt",
+      "sourceLine": 5,
+      "file": "games/simple-games--005-grape-gripe.json"
+    },
+    {
+      "name": "SEEK N DESTROY",
+      "sourcePack": "simple-games",
+      "sourceFile": "Simple Games.txt",
+      "sourceLine": 6,
+      "file": "games/simple-games--006-seek-n-destroy.json"
+    },
+    {
+      "name": "BUG SNOOKER",
+      "sourcePack": "simple-games",
+      "sourceFile": "Simple Games.txt",
+      "sourceLine": 7,
+      "file": "games/simple-games--007-bug-snooker.json"
+    },
+    {
+      "name": "COOL KOALA",
+      "sourcePack": "simple-games",
+      "sourceFile": "Simple Games.txt",
+      "sourceLine": 8,
+      "file": "games/simple-games--008-cool-koala.json"
+    }
+  ]
+}

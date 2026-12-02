@@ -12,8 +12,6 @@ import SpriteKit
 @UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate {
     
-    var window: UIWindow?
-    
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
         // Override point for customization after application launch.
         Diagnostics.install()
@@ -21,61 +19,12 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     }
     
     func getMainScene() -> MainScene? {
-        let view = window?.rootViewController?.view as? SKView
-        return view?.scene as? MainScene
-    }
-    
-    func applicationWillResignActive(_ application: UIApplication) {
-        // Sent when the application is about to move from active to inactive state. This can occur for certain types of temporary interruptions (such as an incoming phone call or SMS message) or when the user quits the application and it begins the transition to the background state.
-        // Use this method to pause ongoing tasks, disable timers, and throttle down OpenGL ES frame rates. Games should use this method to pause the game.
-        
-        if let mainScene = getMainScene() {
-            mainScene.view?.isPaused = true
-            guard let fascinator = mainScene.fascinator else { return }
-            if fascinator.isPaused == false{
-                fascinator.needsUnpausingAfterFocusLost = true
+        for scene in UIApplication.shared.connectedScenes {
+            if let delegate = scene.delegate as? GameSceneDelegate {
+                return delegate.mainScene
             }
-            fascinator.pauseImmediately()
-            //mainScene.cacheGeneratorGenome()
         }
-    }
-    
-    func applicationDidEnterBackground(_ application: UIApplication) {
-        // Use this method to release shared resources, save user data, invalidate timers, and store enough application state information to restore your application to its current state in case it is terminated later.
-        // If your application supports background execution, this method is called instead of applicationWillTerminate: when the user quits.
-        
-        if let mainScene = getMainScene() {
-            mainScene.view?.isPaused = true
-            guard let fascinator = mainScene.fascinator else { return }
-            if fascinator.isPaused == false{
-                fascinator.needsUnpausingAfterFocusLost = true
-            }
-            fascinator.pauseImmediately()
-        }
-
-    }
-    
-    func applicationWillEnterForeground(_ application: UIApplication) {
-        // Called as part of the transition from the background to the inactive state; here you can undo many of the changes made on entering the background.
-        if let engine = MPCGDAudio.engine, engine.isRunning {
-            _ = MPCGDAudio.start()
-        }
-    }
-    
-    func applicationDidBecomeActive(_ application: UIApplication) {
-        // Restart any tasks that were paused (or not yet started) while the application was inactive. If the application was previously in the background, optionally refresh the user interface.
-        
-        if let mainScene = getMainScene() {
-            mainScene.view?.isPaused = false
-            if let fascinator = mainScene.fascinator, fascinator.needsUnpausingAfterFocusLost{
-                fascinator.needsUnpausingAfterFocusLost = false
-                fascinator.releaseFromPause()
-            }
-            if let engine = MPCGDAudio.engine, engine.isRunning {
-                _ = MPCGDAudio.start()
-            }
-            mainScene.db_client?.flushPendingBacklog()
-        }
+        return nil
     }
     
     func applicationWillTerminate(_ application: UIApplication) {
@@ -156,5 +105,46 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
                 abort()
             }
         }
+    }
+}
+
+final class GameSceneDelegate: UIResponder, UIWindowSceneDelegate {
+    // UIKit creates this window from the scene configuration's Main storyboard.
+    var window: UIWindow?
+
+    var mainScene: MainScene? {
+        let view = window?.rootViewController?.view as? SKView
+        return view?.scene as? MainScene
+    }
+
+    func sceneWillResignActive(_ scene: UIScene) { pauseGame() }
+    func sceneDidEnterBackground(_ scene: UIScene) { pauseGame() }
+    func sceneWillEnterForeground(_ scene: UIScene) { refreshAudio() }
+
+    private func pauseGame() {
+        guard let scene = mainScene else { return }
+        scene.view?.isPaused = true
+        guard let game = scene.fascinator else { return }
+        if !game.isPaused {
+            game.needsUnpausingAfterFocusLost = true
+        }
+        game.pauseImmediately()
+    }
+
+    private func refreshAudio() {
+        if let engine = MPCGDAudio.engine, engine.isRunning {
+            _ = MPCGDAudio.start()
+        }
+    }
+
+    func sceneDidBecomeActive(_ windowScene: UIScene) {
+        guard let scene = mainScene else { return }
+        scene.view?.isPaused = false
+        if let game = scene.fascinator, game.needsUnpausingAfterFocusLost {
+            game.needsUnpausingAfterFocusLost = false
+            game.releaseFromPause()
+        }
+        refreshAudio()
+        scene.db_client?.flushPendingBacklog()
     }
 }
